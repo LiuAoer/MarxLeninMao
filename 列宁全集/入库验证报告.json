@@ -1,0 +1,714 @@
+[
+  {
+    "title": "列宁全集(01)",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(01).pdf",
+    "id": "f21549d31bfbfeead141b8ca",
+    "category": "列宁全集（第二版）",
+    "pages": 543,
+    "methods": {
+      "ocr": 2,
+      "text": 541
+    },
+    "query": "这些民主主义者什么也没有",
+    "matches": 1,
+    "reader_url": "http://127.0.0.1:8765/?doc=f21549d31bfbfeead141b8ca&page=271"
+  },
+  {
+    "title": "列宁全集(02)",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(02).pdf",
+    "id": "091f8eb6a579dc33efe507e1",
+    "category": "列宁全集（第二版）",
+    "pages": 533,
+    "methods": {
+      "ocr": 2,
+      "text": 531
+    },
+    "query": "雇佣工人的百分比大于耕作",
+    "matches": 1,
+    "reader_url": "http://127.0.0.1:8765/?doc=091f8eb6a579dc33efe507e1&page=266"
+  },
+  {
+    "title": "列宁全集(03)",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(03).pdf",
+    "id": "e99e70a1d64e324bcd88ca78",
+    "category": "列宁全集（第二版）",
+    "pages": 646,
+    "methods": {
+      "ocr": 2,
+      "text": 644
+    },
+    "query": "到处都听得到地主的怨言",
+    "matches": 1,
+    "reader_url": "http://127.0.0.1:8765/?doc=e99e70a1d64e324bcd88ca78&page=323"
+  },
+  {
+    "title": "列宁全集(04)",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(04).pdf",
+    "id": "7a35aaedcf6e9b552b29e2dd",
+    "category": "列宁全集（第二版）",
+    "pages": 451,
+    "methods": {
+      "ocr": 1,
+      "text": 450
+    },
+    "query": "我们在进行宣传鼓动时",
+    "matches": 1,
+    "reader_url": "http://127.0.0.1:8765/?doc=7a35aaedcf6e9b552b29e2dd&page=225"
+  },
+  {
+    "title": "列宁全集(05)",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(05).pdf",
+    "id": "bc2e38847cf071bcfe8eebfc",
+    "category": "列宁全集（第二版）",
+    "pages": 440,
+    "methods": {
+      "text": 440
+    },
+    "query": "我们指的都是那种不经常依",
+    "matches": 1,
+    "reader_url": "http://127.0.0.1:8765/?doc=bc2e38847cf071bcfe8eebfc&page=220"
+  },
+  {
+    "title": "列宁全集(06)",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(06).pdf",
+    "id": "af9478029666e6aacf93c379",
+    "category": "列宁全集（第二版）",
+    "pages": 524,
+    "methods": {
+      "text": 524
+    },
+    "query": "万卢布还没有收到",
+    "matches": 1,
+    "reader_url": "http://127.0.0.1:8765/?doc=af9478029666e6aacf93c379&page=262"
+  },
+  {
+    "title": "列宁全集(07)",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(07).pdf",
+    "id": "cbde54bc154f988cccd0e397",
+    "category": "列宁全集（第二版）",
+    "pages": 540,
+    "methods": {
+      "text": 540
+    },
+    "query": "同志来参加代表大会",
+    "matches": 1,
+    "reader_url": "http://127.0.0.1:8765/?doc=cbde54bc154f988cccd0e397&page=270"
+  },
+  {
+    "title": "列宁全集(08)",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(08).pdf",
+    "id": "1be85ac79d637fb50beb0882",
+    "category": "列宁全集（第二版）",
+    "pages": 589,
+    "methods": {
+      "text": 589
+    },
+    "query": "又有一个反火星派分子",
+    "matches": 1,
+    "reader_url": "http://127.0.0.1:8765/?doc=1be85ac79d637fb50beb0882&page=294"
+  },
+  {
+    "title": "列宁全集(09)",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(09).pdf",
+    "id": "8933d8550505a42b1367b9bc",
+    "category": "列宁全集（第二版）",
+    "pages": 490,
+    "methods": {
+      "ocr": 2,
+      "text": 488
+    },
+    "query": "个工人组成的代表团",
+    "matches": 1,
+    "reader_url": "http://127.0.0.1:8765/?doc=8933d8550505a42b1367b9bc&page=245"
+  },
+  {
+    "title": "列宁全集(10)",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(10).pdf",
+    "id": "332fa42a290e94a35d531226",
+    "category": "列宁全集（第二版）",
+    "pages": 488,
+    "methods": {
+      "text": 488
+    },
+    "query": "名代表大会的代表支持希波",
+    "matches": 1,
+    "reader_url": "http://127.0.0.1:8765/?doc=332fa42a290e94a35d531226&page=244"
+  },
+  {
+    "title": "列宁全集(11)",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(11).pdf",
+    "id": "b2b6c8455ac2dbc8d6227fa2",
+    "category": "列宁全集（第二版）",
+    "pages": 527,
+    "methods": {
+      "text": 527
+    },
+    "query": "地方自治机关和城市参加饥",
+    "matches": 1,
+    "reader_url": "http://127.0.0.1:8765/?doc=b2b6c8455ac2dbc8d6227fa2&page=263"
+  },
+  {
+    "title": "列宁全集(12)",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(12).pdf",
+    "id": "0c3704aa2ed63ab73b7d7369",
+    "category": "列宁全集（第二版）",
+    "pages": 470,
+    "methods": {
+      "ocr": 1,
+      "text": 469
+    },
+    "query": "对待国家杜马的态度",
+    "matches": 14,
+    "reader_url": "http://127.0.0.1:8765/?doc=0c3704aa2ed63ab73b7d7369&page=9"
+  },
+  {
+    "title": "列宁全集(13)",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(13).pdf",
+    "id": "b8ed05f409b3204ce746548c",
+    "category": "列宁全集（第二版）",
+    "pages": 489,
+    "methods": {
+      "text": 489
+    },
+    "query": "责的官吏的横行霸道",
+    "matches": 1,
+    "reader_url": "http://127.0.0.1:8765/?doc=b8ed05f409b3204ce746548c&page=244"
+  },
+  {
+    "title": "列宁全集(14)",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(14).pdf",
+    "id": "45caf09e232b2cb1d31c6dc4",
+    "category": "列宁全集（第二版）",
+    "pages": 503,
+    "methods": {
+      "text": 503
+    },
+    "query": "纸每天都向读者发问",
+    "matches": 1,
+    "reader_url": "http://127.0.0.1:8765/?doc=45caf09e232b2cb1d31c6dc4&page=251"
+  },
+  {
+    "title": "列宁全集(15)",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(15).pdf",
+    "id": "e652a6c087da29e77387f3ec",
+    "category": "列宁全集（第二版）",
+    "pages": 483,
+    "methods": {
+      "text": 483
+    },
+    "query": "对杜马的口诛笔伐",
+    "matches": 1,
+    "reader_url": "http://127.0.0.1:8765/?doc=e652a6c087da29e77387f3ec&page=241"
+  },
+  {
+    "title": "列宁全集(16)",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(16).pdf",
+    "id": "29ba3fb240acb702ee884a4f",
+    "category": "列宁全集（第二版）",
+    "pages": 583,
+    "methods": {
+      "text": 583
+    },
+    "query": "会把资本吸引到特别有利可",
+    "matches": 1,
+    "reader_url": "http://127.0.0.1:8765/?doc=29ba3fb240acb702ee884a4f&page=291"
+  },
+  {
+    "title": "列宁全集(17)",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(17).pdf",
+    "id": "b5549b5f1b9e9b55e9780203",
+    "category": "列宁全集（第二版）",
+    "pages": 523,
+    "methods": {
+      "ocr": 1,
+      "text": 522
+    },
+    "query": "我们纲领的基本原则保证了",
+    "matches": 1,
+    "reader_url": "http://127.0.0.1:8765/?doc=b5549b5f1b9e9b55e9780203&page=261"
+  },
+  {
+    "title": "列宁全集(18)",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(18).pdf",
+    "id": "053c735a59b975fd9bc0f8a9",
+    "category": "列宁全集（第二版）",
+    "pages": 452,
+    "methods": {
+      "ocr": 2,
+      "text": 450
+    },
+    "query": "唯物主义的认识论和经验批",
+    "matches": 60,
+    "reader_url": "http://127.0.0.1:8765/?doc=053c735a59b975fd9bc0f8a9&page=7"
+  },
+  {
+    "title": "列宁全集(19)",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(19).pdf",
+    "id": "4f0904b107254c3ff47f1947",
+    "category": "列宁全集（第二版）",
+    "pages": 537,
+    "methods": {
+      "ocr": 2,
+      "text": 535
+    },
+    "query": "时有世界上最革命的议会和",
+    "matches": 1,
+    "reader_url": "http://127.0.0.1:8765/?doc=4f0904b107254c3ff47f1947&page=268"
+  },
+  {
+    "title": "列宁全集(20)",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(20).pdf",
+    "id": "d22fec4e0dc27c57e573bde9",
+    "category": "列宁全集（第二版）",
+    "pages": 599,
+    "methods": {
+      "ocr": 1,
+      "text": 598
+    },
+    "query": "骑士般勇敢地说道",
+    "matches": 1,
+    "reader_url": "http://127.0.0.1:8765/?doc=d22fec4e0dc27c57e573bde9&page=299"
+  },
+  {
+    "title": "列宁全集(21)",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(21).pdf",
+    "id": "736cdfe66ba8e41a13e0e0b2",
+    "category": "列宁全集（第二版）",
+    "pages": 610,
+    "methods": {
+      "ocr": 2,
+      "text": 608
+    },
+    "query": "政治谎言和各种骗人的",
+    "matches": 1,
+    "reader_url": "http://127.0.0.1:8765/?doc=736cdfe66ba8e41a13e0e0b2&page=305"
+  },
+  {
+    "title": "列宁全集(22)",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(22).pdf",
+    "id": "4725443f984200e4ef463c26",
+    "category": "列宁全集（第二版）",
+    "pages": 551,
+    "methods": {
+      "ocr": 1,
+      "text": 550
+    },
+    "query": "俄国觉悟的工人已经不是第",
+    "matches": 1,
+    "reader_url": "http://127.0.0.1:8765/?doc=4725443f984200e4ef463c26&page=275"
+  },
+  {
+    "title": "列宁全集(23)",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(23).pdf",
+    "id": "a992b7f845a0df923b5a7f4a",
+    "category": "列宁全集（第二版）",
+    "pages": 574,
+    "methods": {
+      "ocr": 1,
+      "text": 573
+    },
+    "query": "他们在街头行动方面",
+    "matches": 1,
+    "reader_url": "http://127.0.0.1:8765/?doc=a992b7f845a0df923b5a7f4a&page=287"
+  },
+  {
+    "title": "列宁全集(24)",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(24).pdf",
+    "id": "1767b6f660063484ae0e66a9",
+    "category": "列宁全集（第二版）",
+    "pages": 522,
+    "methods": {
+      "text": 522
+    },
+    "query": "那他们就必须坚持民族问题",
+    "matches": 1,
+    "reader_url": "http://127.0.0.1:8765/?doc=1767b6f660063484ae0e66a9&page=261"
+  },
+  {
+    "title": "列宁全集(25)",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(25).pdf",
+    "id": "740acd24a4ea3110443e56b3",
+    "category": "列宁全集（第二版）",
+    "pages": 568,
+    "methods": {
+      "text": 568
+    },
+    "query": "对于东欧和亚洲来说",
+    "matches": 1,
+    "reader_url": "http://127.0.0.1:8765/?doc=740acd24a4ea3110443e56b3&page=284"
+  },
+  {
+    "title": "列宁全集(26)",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(26).pdf",
+    "id": "ea5c5536cdc3fb00d20b1bf9",
+    "category": "列宁全集（第二版）",
+    "pages": 494,
+    "methods": {
+      "text": 494
+    },
+    "query": "他们屈服于环境的压力",
+    "matches": 1,
+    "reader_url": "http://127.0.0.1:8765/?doc=ea5c5536cdc3fb00d20b1bf9&page=247"
+  },
+  {
+    "title": "列宁全集(27)",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(27).pdf",
+    "id": "15621556a50c806428a43b25",
+    "category": "列宁全集（第二版）",
+    "pages": 590,
+    "methods": {
+      "ocr": 1,
+      "text": 589
+    },
+    "query": "而且只有他们是独立行动的",
+    "matches": 1,
+    "reader_url": "http://127.0.0.1:8765/?doc=15621556a50c806428a43b25&page=295"
+  },
+  {
+    "title": "列宁全集(28)",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(28).pdf",
+    "id": "dfc22c64deeeb5b4269c41e5",
+    "category": "列宁全集（第二版）",
+    "pages": 511,
+    "methods": {
+      "ocr": 1,
+      "text": 510
+    },
+    "query": "请看工会代表大会的决议",
+    "matches": 1,
+    "reader_url": "http://127.0.0.1:8765/?doc=dfc22c64deeeb5b4269c41e5&page=255"
+  },
+  {
+    "title": "列宁全集(29)",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(29).pdf",
+    "id": "dd4263dbc30b9d833238e02d",
+    "category": "列宁全集（第二版）",
+    "pages": 606,
+    "methods": {
+      "ocr": 4,
+      "text": 602
+    },
+    "query": "我们才全文转载了执行委员",
+    "matches": 1,
+    "reader_url": "http://127.0.0.1:8765/?doc=dd4263dbc30b9d833238e02d&page=303"
+  },
+  {
+    "title": "列宁全集(30)",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(30).pdf",
+    "id": "3dea39871a4e710b4dae83fa",
+    "category": "列宁全集（第二版）",
+    "pages": 516,
+    "methods": {
+      "ocr": 1,
+      "text": 515
+    },
+    "query": "资本家的第一千零一次谎话",
+    "matches": 6,
+    "reader_url": "http://127.0.0.1:8765/?doc=3dea39871a4e710b4dae83fa&page=10"
+  },
+  {
+    "title": "列宁全集(31)",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(31).pdf",
+    "id": "3cd01f3b3f1d7a904767a90c",
+    "category": "列宁全集（第二版）",
+    "pages": 144,
+    "methods": {
+      "text": 144
+    },
+    "query": "年才译成德文发表在",
+    "matches": 1,
+    "reader_url": "http://127.0.0.1:8765/?doc=3cd01f3b3f1d7a904767a90c&page=72"
+  },
+  {
+    "title": "列宁全集(32)",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(32).pdf",
+    "id": "33af2af31359ed72d13efdd0",
+    "category": "列宁全集（第二版）",
+    "pages": 517,
+    "methods": {
+      "text": 517
+    },
+    "query": "现在我们已经有了胜利的保",
+    "matches": 1,
+    "reader_url": "http://127.0.0.1:8765/?doc=33af2af31359ed72d13efdd0&page=258"
+  },
+  {
+    "title": "列宁全集(33)",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(33).pdf",
+    "id": "936338756c1c816148c8c349",
+    "category": "列宁全集（第二版）",
+    "pages": 581,
+    "methods": {
+      "text": 581
+    },
+    "query": "在俄国社会民主工党",
+    "matches": 43,
+    "reader_url": "http://127.0.0.1:8765/?doc=936338756c1c816148c8c349&page=7"
+  },
+  {
+    "title": "列宁全集(34)",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(34).pdf",
+    "id": "fc6de2086d99403bf3513fb4",
+    "category": "列宁全集（第二版）",
+    "pages": 650,
+    "methods": {
+      "ocr": 1,
+      "text": 649
+    },
+    "query": "既然目前德国政府改变立场",
+    "matches": 1,
+    "reader_url": "http://127.0.0.1:8765/?doc=fc6de2086d99403bf3513fb4&page=325"
+  },
+  {
+    "title": "列宁全集(35)",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(35).pdf",
+    "id": "cfce648e335c346e1c868c54",
+    "category": "列宁全集（第二版）",
+    "pages": 668,
+    "methods": {
+      "text": 668
+    },
+    "query": "另一个极有意义极重要的问",
+    "matches": 1,
+    "reader_url": "http://127.0.0.1:8765/?doc=cfce648e335c346e1c868c54&page=334"
+  },
+  {
+    "title": "列宁全集(36)",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(36).pdf",
+    "id": "6cdc2ea77b0a8148c3806a32",
+    "category": "列宁全集（第二版）",
+    "pages": 510,
+    "methods": {
+      "ocr": 1,
+      "text": 509
+    },
+    "query": "关于同中农的关系问题",
+    "matches": 5,
+    "reader_url": "http://127.0.0.1:8765/?doc=6cdc2ea77b0a8148c3806a32&page=9"
+  },
+  {
+    "title": "列宁全集(37)",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(37).pdf",
+    "id": "e5444fa105f983a0f8eebf7a",
+    "category": "列宁全集（第二版）",
+    "pages": 542,
+    "methods": {
+      "text": 542
+    },
+    "query": "德国共产党中央委员会的信",
+    "matches": 4,
+    "reader_url": "http://127.0.0.1:8765/?doc=e5444fa105f983a0f8eebf7a&page=9"
+  },
+  {
+    "title": "列宁全集(38)",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(38).pdf",
+    "id": "c6b77c0d496b92e0afc82836",
+    "category": "列宁全集（第二版）",
+    "pages": 467,
+    "methods": {
+      "text": 467
+    },
+    "query": "以握有非生产所必需的余粮",
+    "matches": 1,
+    "reader_url": "http://127.0.0.1:8765/?doc=c6b77c0d496b92e0afc82836&page=233"
+  },
+  {
+    "title": "列宁全集(39)",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(39).pdf",
+    "id": "21dfa07f58b49a42e77724fd",
+    "category": "列宁全集（第二版）",
+    "pages": 600,
+    "methods": {
+      "text": 600
+    },
+    "query": "克兰和波兰之间的战争状态",
+    "matches": 1,
+    "reader_url": "http://127.0.0.1:8765/?doc=21dfa07f58b49a42e77724fd&page=300"
+  },
+  {
+    "title": "列宁全集(40)",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(40).pdf",
+    "id": "8c560eb5d94ea5b174f036d7",
+    "category": "列宁全集（第二版）",
+    "pages": 581,
+    "methods": {
+      "text": 581
+    },
+    "query": "托洛茨基同志和布哈林同志",
+    "matches": 57,
+    "reader_url": "http://127.0.0.1:8765/?doc=8c560eb5d94ea5b174f036d7&page=10"
+  },
+  {
+    "title": "列宁全集(41)",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(41).pdf",
+    "id": "801c2da9e50d1ac9d3381419",
+    "category": "列宁全集（第二版）",
+    "pages": 525,
+    "methods": {
+      "text": 525
+    },
+    "query": "要竭力帮助广大劳动者",
+    "matches": 1,
+    "reader_url": "http://127.0.0.1:8765/?doc=801c2da9e50d1ac9d3381419&page=262"
+  },
+  {
+    "title": "列宁全集(42)",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(42).pdf",
+    "id": "b00fc798127d7a800cd3f4bd",
+    "category": "列宁全集（第二版）",
+    "pages": 702,
+    "methods": {
+      "text": 702
+    },
+    "query": "而战争结束后法国解决电气",
+    "matches": 1,
+    "reader_url": "http://127.0.0.1:8765/?doc=b00fc798127d7a800cd3f4bd&page=351"
+  },
+  {
+    "title": "列宁全集(43)",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(43).pdf",
+    "id": "e4084095c925d77b378ec64e",
+    "category": "列宁全集（第二版）",
+    "pages": 678,
+    "methods": {
+      "text": 678
+    },
+    "query": "我建议将这笔款项定为",
+    "matches": 1,
+    "reader_url": "http://127.0.0.1:8765/?doc=e4084095c925d77b378ec64e&page=339"
+  },
+  {
+    "title": "列宁全集(44)",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(44).pdf",
+    "id": "6b9af8a7920f5b80cae0d9e3",
+    "category": "列宁全集（第二版）",
+    "pages": 655,
+    "methods": {
+      "text": 655
+    },
+    "query": "握手并祝一切都好",
+    "matches": 1,
+    "reader_url": "http://127.0.0.1:8765/?doc=6b9af8a7920f5b80cae0d9e3&page=327"
+  },
+  {
+    "title": "列宁全集(45)",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(45).pdf",
+    "id": "8dc7e107ce7519949477d8ab",
+    "category": "列宁全集（第二版）",
+    "pages": 479,
+    "methods": {
+      "text": 479
+    },
+    "query": "我们已把这事办妥",
+    "matches": 1,
+    "reader_url": "http://127.0.0.1:8765/?doc=8dc7e107ce7519949477d8ab&page=239"
+  },
+  {
+    "title": "列宁全集(46)",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(46).pdf",
+    "id": "281649aad66f1e596c567aad",
+    "category": "列宁全集（第二版）",
+    "pages": 645,
+    "methods": {
+      "text": 645
+    },
+    "query": "从波罗宁发往彼得堡",
+    "matches": 10,
+    "reader_url": "http://127.0.0.1:8765/?doc=281649aad66f1e596c567aad&page=318"
+  },
+  {
+    "title": "列宁全集(47)",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(47).pdf",
+    "id": "5f1371714c96a64898411076",
+    "category": "列宁全集（第二版）",
+    "pages": 773,
+    "methods": {
+      "text": 773
+    },
+    "query": "我们的通信出现了障碍",
+    "matches": 1,
+    "reader_url": "http://127.0.0.1:8765/?doc=5f1371714c96a64898411076&page=386"
+  },
+  {
+    "title": "列宁全集(48)",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(48).pdf",
+    "id": "81d986c4bc2dba1956858fa9",
+    "category": "列宁全集（第二版）",
+    "pages": 942,
+    "methods": {
+      "text": 942
+    },
+    "query": "亲爱的施略普尼柯夫同志",
+    "matches": 2,
+    "reader_url": "http://127.0.0.1:8765/?doc=81d986c4bc2dba1956858fa9&page=471"
+  },
+  {
+    "title": "列宁全集(49)",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(49).pdf",
+    "id": "a3dc4181c4ac6d6d5a308b3f",
+    "category": "列宁全集（第二版）",
+    "pages": 836,
+    "methods": {
+      "text": 836
+    },
+    "query": "我们是否应当作出如下决定",
+    "matches": 1,
+    "reader_url": "http://127.0.0.1:8765/?doc=a3dc4181c4ac6d6d5a308b3f&page=418"
+  },
+  {
+    "title": "列宁全集(50)",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(50).pdf",
+    "id": "af287ef9c27bf1493ae406ec",
+    "category": "列宁全集（第二版）",
+    "pages": 697,
+    "methods": {
+      "ocr": 1,
+      "text": 696
+    },
+    "query": "关于斯维里河水电站建设者",
+    "matches": 1,
+    "reader_url": "http://127.0.0.1:8765/?doc=af287ef9c27bf1493ae406ec&page=348"
+  },
+  {
+    "title": "列宁全集(51)",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(51).pdf",
+    "id": "7e7bede7cce1056b81c4ae6e",
+    "category": "列宁全集（第二版）",
+    "pages": 708,
+    "methods": {
+      "ocr": 1,
+      "text": 707
+    },
+    "query": "致共产主义的敬礼",
+    "matches": 107,
+    "reader_url": "http://127.0.0.1:8765/?doc=7e7bede7cce1056b81c4ae6e&page=50"
+  },
+  {
+    "title": "列宁全集(52)",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(52).pdf",
+    "id": "572fa4966071f84b120e1b87",
+    "category": "列宁全集（第二版）",
+    "pages": 761,
+    "methods": {
+      "ocr": 4,
+      "text": 757
+    },
+    "query": "和给哥尔布诺夫的指志",
+    "matches": 1,
+    "reader_url": "http://127.0.0.1:8765/?doc=572fa4966071f84b120e1b87&page=380"
+  },
+  {
+    "title": "列宁全集(53)",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(53).pdf",
+    "id": "280aa55007df13547198e72c",
+    "category": "列宁全集（第二版）",
+    "pages": 669,
+    "methods": {
+      "ocr": 6,
+      "text": 663
+    },
+    "query": "连米嘉也被禁止探望",
+    "matches": 1,
+    "reader_url": "http://127.0.0.1:8765/?doc=280aa55007df13547198e72c&page=334"
+  }
+]

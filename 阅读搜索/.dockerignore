@@ -1,0 +1,9 @@
+data
+tests
+__pycache__
+*.py[cod]
+.codex-tmp
+deploy/library
+deploy/state
+deploy/.env
+deploy/.env.*

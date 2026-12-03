@@ -1,0 +1,1274 @@
+[
+  {
+    "source_url": "https://raw.githubusercontent.com/RedRevolution1949/marx-lenin-stalin-mao/6cd8672dee02faa5a5a8db54df3cedccb7020158/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86%2801%29.pdf",
+    "source_index": "https://github.com/RedRevolution1949/marx-lenin-stalin-mao",
+    "commit": "6cd8672dee02faa5a5a8db54df3cedccb7020158",
+    "git_blob": "96196bdf52861d34de0bb545c747432847a03b94",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(01).pdf",
+    "bytes": 3347582,
+    "pages": 543,
+    "sha256": "fb1e91f0069a9a5d681b971ed2e5973a49c175b4bbd40968dd2331c8cbdb2f81",
+    "samples": [
+      {
+        "page": 1,
+        "text_chars": 52
+      },
+      {
+        "page": 21,
+        "text_chars": 471
+      },
+      {
+        "page": 272,
+        "text_chars": 720
+      }
+    ]
+  },
+  {
+    "source_url": "https://raw.githubusercontent.com/RedRevolution1949/marx-lenin-stalin-mao/6cd8672dee02faa5a5a8db54df3cedccb7020158/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86%2802%29.pdf",
+    "source_index": "https://github.com/RedRevolution1949/marx-lenin-stalin-mao",
+    "commit": "6cd8672dee02faa5a5a8db54df3cedccb7020158",
+    "git_blob": "38a6987070c600aadae1bd62657e4affcc4f9d38",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(02).pdf",
+    "bytes": 3138870,
+    "pages": 533,
+    "sha256": "69d1b9ab9206c4b6d7abf86d480bd6a5d7dd1575b488c3c89320819c5497a7f8",
+    "samples": [
+      {
+        "page": 1,
+        "text_chars": 52
+      },
+      {
+        "page": 21,
+        "text_chars": 264
+      },
+      {
+        "page": 267,
+        "text_chars": 832
+      }
+    ]
+  },
+  {
+    "source_url": "https://raw.githubusercontent.com/RedRevolution1949/marx-lenin-stalin-mao/6cd8672dee02faa5a5a8db54df3cedccb7020158/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86%2805%29.pdf",
+    "source_index": "https://github.com/RedRevolution1949/marx-lenin-stalin-mao",
+    "commit": "6cd8672dee02faa5a5a8db54df3cedccb7020158",
+    "git_blob": "77887c1173fc694145d90b4c3adda5ec8a9332c4",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(05).pdf",
+    "bytes": 2865760,
+    "pages": 440,
+    "sha256": "0180575aac4c79e6b1f8516d345fdd42972754452d8f593b5d138afd8e0f52f2",
+    "samples": [
+      {
+        "page": 1,
+        "text_chars": 105
+      },
+      {
+        "page": 21,
+        "text_chars": 143
+      },
+      {
+        "page": 221,
+        "text_chars": 826
+      }
+    ]
+  },
+  {
+    "source_url": "https://raw.githubusercontent.com/RedRevolution1949/marx-lenin-stalin-mao/6cd8672dee02faa5a5a8db54df3cedccb7020158/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86%2803%29.pdf",
+    "source_index": "https://github.com/RedRevolution1949/marx-lenin-stalin-mao",
+    "commit": "6cd8672dee02faa5a5a8db54df3cedccb7020158",
+    "git_blob": "3a6f32d1efb53fdb3d594806c6d7e2c5380b905f",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(03).pdf",
+    "bytes": 3710375,
+    "pages": 646,
+    "sha256": "c0d87d938be3a0244ae3e2e58a8d8c1b9327a8fba24dace3cb45ecf2cee2eaf2",
+    "samples": [
+      {
+        "page": 1,
+        "text_chars": 52
+      },
+      {
+        "page": 21,
+        "text_chars": 601
+      },
+      {
+        "page": 324,
+        "text_chars": 153
+      }
+    ]
+  },
+  {
+    "source_url": "https://raw.githubusercontent.com/RedRevolution1949/marx-lenin-stalin-mao/6cd8672dee02faa5a5a8db54df3cedccb7020158/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86%2804%29.pdf",
+    "source_index": "https://github.com/RedRevolution1949/marx-lenin-stalin-mao",
+    "commit": "6cd8672dee02faa5a5a8db54df3cedccb7020158",
+    "git_blob": "af2d681d1721d4cb21c5b58dae3d3d09db14f8b1",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(04).pdf",
+    "bytes": 2492956,
+    "pages": 451,
+    "sha256": "aef90e8c34615957d067af26189f9d74bb4ddb90975c6b00f341e9b667dc1bad",
+    "samples": [
+      {
+        "page": 1,
+        "text_chars": 52
+      },
+      {
+        "page": 21,
+        "text_chars": 816
+      },
+      {
+        "page": 226,
+        "text_chars": 246
+      }
+    ]
+  },
+  {
+    "source_url": "https://raw.githubusercontent.com/RedRevolution1949/marx-lenin-stalin-mao/6cd8672dee02faa5a5a8db54df3cedccb7020158/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86%2806%29.pdf",
+    "source_index": "https://github.com/RedRevolution1949/marx-lenin-stalin-mao",
+    "commit": "6cd8672dee02faa5a5a8db54df3cedccb7020158",
+    "git_blob": "1378a4f84fa099b3be19c2668dfc77c4e1194a5f",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(06).pdf",
+    "bytes": 3211746,
+    "pages": 524,
+    "sha256": "f80ffa86057b8b2eb5a2f370d00949b1108edd9438758dbb20a93ad2ede1d643",
+    "samples": [
+      {
+        "page": 1,
+        "text_chars": 52
+      },
+      {
+        "page": 21,
+        "text_chars": 743
+      },
+      {
+        "page": 263,
+        "text_chars": 846
+      }
+    ]
+  },
+  {
+    "source_url": "https://raw.githubusercontent.com/RedRevolution1949/marx-lenin-stalin-mao/6cd8672dee02faa5a5a8db54df3cedccb7020158/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86%2809%29.pdf",
+    "source_index": "https://github.com/RedRevolution1949/marx-lenin-stalin-mao",
+    "commit": "6cd8672dee02faa5a5a8db54df3cedccb7020158",
+    "git_blob": "ac97112f8a4cf005d556debf10f2b6bc788c76e5",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(09).pdf",
+    "bytes": 2741427,
+    "pages": 490,
+    "sha256": "5cad07a235b3312d002756ad071d2aa96812f4004d9dbff9cc7c9e954d6e907c",
+    "samples": [
+      {
+        "page": 1,
+        "text_chars": 0
+      },
+      {
+        "page": 21,
+        "text_chars": 774
+      },
+      {
+        "page": 246,
+        "text_chars": 509
+      }
+    ]
+  },
+  {
+    "source_url": "https://raw.githubusercontent.com/RedRevolution1949/marx-lenin-stalin-mao/6cd8672dee02faa5a5a8db54df3cedccb7020158/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86%2810%29.pdf",
+    "source_index": "https://github.com/RedRevolution1949/marx-lenin-stalin-mao",
+    "commit": "6cd8672dee02faa5a5a8db54df3cedccb7020158",
+    "git_blob": "f0307156b1999572046a766cb18631506f3fd2c9",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(10).pdf",
+    "bytes": 2708668,
+    "pages": 488,
+    "sha256": "0b39bbd017a5aca0f29dad623d24470af925743e24ee350eef20a3aaf049a183",
+    "samples": [
+      {
+        "page": 1,
+        "text_chars": 52
+      },
+      {
+        "page": 21,
+        "text_chars": 815
+      },
+      {
+        "page": 245,
+        "text_chars": 795
+      }
+    ]
+  },
+  {
+    "source_url": "https://raw.githubusercontent.com/RedRevolution1949/marx-lenin-stalin-mao/6cd8672dee02faa5a5a8db54df3cedccb7020158/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86%2808%29.pdf",
+    "source_index": "https://github.com/RedRevolution1949/marx-lenin-stalin-mao",
+    "commit": "6cd8672dee02faa5a5a8db54df3cedccb7020158",
+    "git_blob": "040b9f710871f4f291a5331b5e34907d5f3c0819",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(08).pdf",
+    "bytes": 3486295,
+    "pages": 589,
+    "sha256": "ae25cd18a57a9bb4c33816612da19514d878986d2c6753e045041b327b6f2b94",
+    "samples": [
+      {
+        "page": 1,
+        "text_chars": 52
+      },
+      {
+        "page": 21,
+        "text_chars": 836
+      },
+      {
+        "page": 295,
+        "text_chars": 738
+      }
+    ]
+  },
+  {
+    "source_url": "https://raw.githubusercontent.com/RedRevolution1949/marx-lenin-stalin-mao/6cd8672dee02faa5a5a8db54df3cedccb7020158/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86%2811%29.pdf",
+    "source_index": "https://github.com/RedRevolution1949/marx-lenin-stalin-mao",
+    "commit": "6cd8672dee02faa5a5a8db54df3cedccb7020158",
+    "git_blob": "1bfc2ee7ffad8cd0cda193adbd09eedcebc50d8a",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(11).pdf",
+    "bytes": 2889821,
+    "pages": 527,
+    "sha256": "90754314c59e7e332b1dfb9d2a35c970e00db6ec011398db51aee06ce20b51f3",
+    "samples": [
+      {
+        "page": 1,
+        "text_chars": 52
+      },
+      {
+        "page": 21,
+        "text_chars": 810
+      },
+      {
+        "page": 264,
+        "text_chars": 840
+      }
+    ]
+  },
+  {
+    "source_url": "https://raw.githubusercontent.com/RedRevolution1949/marx-lenin-stalin-mao/6cd8672dee02faa5a5a8db54df3cedccb7020158/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86%2807%29.pdf",
+    "source_index": "https://github.com/RedRevolution1949/marx-lenin-stalin-mao",
+    "commit": "6cd8672dee02faa5a5a8db54df3cedccb7020158",
+    "git_blob": "8a60b1a590db60b08a5244a4d76b63ed267488a6",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(07).pdf",
+    "bytes": 3097797,
+    "pages": 540,
+    "sha256": "b8302714fda30d0ea97d4390d3f6d5cabc0c11e8cdfea88b8033cfe4602bbb33",
+    "samples": [
+      {
+        "page": 1,
+        "text_chars": 52
+      },
+      {
+        "page": 21,
+        "text_chars": 824
+      },
+      {
+        "page": 271,
+        "text_chars": 655
+      }
+    ]
+  },
+  {
+    "source_url": "https://raw.githubusercontent.com/RedRevolution1949/marx-lenin-stalin-mao/6cd8672dee02faa5a5a8db54df3cedccb7020158/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86%2812%29.pdf",
+    "source_index": "https://github.com/RedRevolution1949/marx-lenin-stalin-mao",
+    "commit": "6cd8672dee02faa5a5a8db54df3cedccb7020158",
+    "git_blob": "66c228e4364755b9b442087a4eefcdb59bc0c946",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(12).pdf",
+    "bytes": 2509525,
+    "pages": 470,
+    "sha256": "861c6e2145d78c73596268fb49290bce31047098c50ffb139a2daa876a0d4a77",
+    "samples": [
+      {
+        "page": 1,
+        "text_chars": 0
+      },
+      {
+        "page": 21,
+        "text_chars": 694
+      },
+      {
+        "page": 236,
+        "text_chars": 476
+      }
+    ]
+  },
+  {
+    "source_url": "https://raw.githubusercontent.com/RedRevolution1949/marx-lenin-stalin-mao/6cd8672dee02faa5a5a8db54df3cedccb7020158/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86%2815%29.pdf",
+    "source_index": "https://github.com/RedRevolution1949/marx-lenin-stalin-mao",
+    "commit": "6cd8672dee02faa5a5a8db54df3cedccb7020158",
+    "git_blob": "4cfa819c891c5220035c130547bfeb428220525f",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(15).pdf",
+    "bytes": 2899236,
+    "pages": 483,
+    "sha256": "6b5f30df58f8c687ad18e9b9b5a94414398ea83e56731a5db948253a693c8650",
+    "samples": [
+      {
+        "page": 1,
+        "text_chars": 52
+      },
+      {
+        "page": 21,
+        "text_chars": 161
+      },
+      {
+        "page": 242,
+        "text_chars": 640
+      }
+    ]
+  },
+  {
+    "source_url": "https://raw.githubusercontent.com/RedRevolution1949/marx-lenin-stalin-mao/6cd8672dee02faa5a5a8db54df3cedccb7020158/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86%2813%29.pdf",
+    "source_index": "https://github.com/RedRevolution1949/marx-lenin-stalin-mao",
+    "commit": "6cd8672dee02faa5a5a8db54df3cedccb7020158",
+    "git_blob": "030582b49fe41f40d13db7e49b9d0e52c5db57e7",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(13).pdf",
+    "bytes": 2882609,
+    "pages": 489,
+    "sha256": "87763d190038f10b95bf7a3fc316585bb34eeafc19c79432d9bf6170e1ed5d66",
+    "samples": [
+      {
+        "page": 1,
+        "text_chars": 52
+      },
+      {
+        "page": 21,
+        "text_chars": 603
+      },
+      {
+        "page": 245,
+        "text_chars": 762
+      }
+    ]
+  },
+  {
+    "source_url": "https://raw.githubusercontent.com/RedRevolution1949/marx-lenin-stalin-mao/6cd8672dee02faa5a5a8db54df3cedccb7020158/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86%2817%29.pdf",
+    "source_index": "https://github.com/RedRevolution1949/marx-lenin-stalin-mao",
+    "commit": "6cd8672dee02faa5a5a8db54df3cedccb7020158",
+    "git_blob": "4321286840629d1b1dd0b894aa5df115cd9e622d",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(17).pdf",
+    "bytes": 3263867,
+    "pages": 523,
+    "sha256": "609fca1cacc0e48fd065ddb5db1427b9d816fbb643869809f0586c3ceaa3f076",
+    "samples": [
+      {
+        "page": 1,
+        "text_chars": 0
+      },
+      {
+        "page": 21,
+        "text_chars": 750
+      },
+      {
+        "page": 262,
+        "text_chars": 784
+      }
+    ]
+  },
+  {
+    "source_url": "https://raw.githubusercontent.com/RedRevolution1949/marx-lenin-stalin-mao/6cd8672dee02faa5a5a8db54df3cedccb7020158/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86%2814%29.pdf",
+    "source_index": "https://github.com/RedRevolution1949/marx-lenin-stalin-mao",
+    "commit": "6cd8672dee02faa5a5a8db54df3cedccb7020158",
+    "git_blob": "5c55b5cdcf1427403283a7cc89b5334f6464469c",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(14).pdf",
+    "bytes": 2987933,
+    "pages": 503,
+    "sha256": "5e88566e69d772264ba2ea8f829924448787410dd57d6eabf4c96e77864cacbf",
+    "samples": [
+      {
+        "page": 1,
+        "text_chars": 52
+      },
+      {
+        "page": 21,
+        "text_chars": 809
+      },
+      {
+        "page": 252,
+        "text_chars": 828
+      }
+    ]
+  },
+  {
+    "source_url": "https://raw.githubusercontent.com/RedRevolution1949/marx-lenin-stalin-mao/6cd8672dee02faa5a5a8db54df3cedccb7020158/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86%2816%29.pdf",
+    "source_index": "https://github.com/RedRevolution1949/marx-lenin-stalin-mao",
+    "commit": "6cd8672dee02faa5a5a8db54df3cedccb7020158",
+    "git_blob": "e5bc4a39e1975c697ca8169a024789cc8961edcb",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(16).pdf",
+    "bytes": 3565011,
+    "pages": 583,
+    "sha256": "9e09f3257d94a95834154576c998822c806e2b27e63900183a08255ea3dbc6bb",
+    "samples": [
+      {
+        "page": 1,
+        "text_chars": 52
+      },
+      {
+        "page": 21,
+        "text_chars": 797
+      },
+      {
+        "page": 292,
+        "text_chars": 865
+      }
+    ]
+  },
+  {
+    "source_url": "https://raw.githubusercontent.com/RedRevolution1949/marx-lenin-stalin-mao/6cd8672dee02faa5a5a8db54df3cedccb7020158/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86%2822%29.pdf",
+    "source_index": "https://github.com/RedRevolution1949/marx-lenin-stalin-mao",
+    "commit": "6cd8672dee02faa5a5a8db54df3cedccb7020158",
+    "git_blob": "d2dbe4b6a1e5df3e268ea53354c7da32d04f0b73",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(22).pdf",
+    "bytes": 2987580,
+    "pages": 551,
+    "sha256": "73b6385d30f5dc77c0a4e3d7092628bae70d497e5c1a612452baa476dbfb4e7f",
+    "samples": [
+      {
+        "page": 1,
+        "text_chars": 0
+      },
+      {
+        "page": 21,
+        "text_chars": 702
+      },
+      {
+        "page": 276,
+        "text_chars": 565
+      }
+    ]
+  },
+  {
+    "source_url": "https://raw.githubusercontent.com/RedRevolution1949/marx-lenin-stalin-mao/6cd8672dee02faa5a5a8db54df3cedccb7020158/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86%2819%29.pdf",
+    "source_index": "https://github.com/RedRevolution1949/marx-lenin-stalin-mao",
+    "commit": "6cd8672dee02faa5a5a8db54df3cedccb7020158",
+    "git_blob": "3e9c4dce6d79f495783dec10a30c32b37335afde",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(19).pdf",
+    "bytes": 2965421,
+    "pages": 537,
+    "sha256": "70ed3071a9d0c80dfa7e1a0f7d5a7fa8b8a64437e2657f8c63425a77a54f45fa",
+    "samples": [
+      {
+        "page": 1,
+        "text_chars": 0
+      },
+      {
+        "page": 21,
+        "text_chars": 761
+      },
+      {
+        "page": 269,
+        "text_chars": 742
+      }
+    ]
+  },
+  {
+    "source_url": "https://raw.githubusercontent.com/RedRevolution1949/marx-lenin-stalin-mao/6cd8672dee02faa5a5a8db54df3cedccb7020158/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86%2821%29.pdf",
+    "source_index": "https://github.com/RedRevolution1949/marx-lenin-stalin-mao",
+    "commit": "6cd8672dee02faa5a5a8db54df3cedccb7020158",
+    "git_blob": "d1c8f3375f4dd9037b1a208f3ece26b8494df36f",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(21).pdf",
+    "bytes": 3232726,
+    "pages": 610,
+    "sha256": "e7771694b216bdaccf68437ffef69e0ed82f3ad4db29814668d987c195273d92",
+    "samples": [
+      {
+        "page": 1,
+        "text_chars": 0
+      },
+      {
+        "page": 21,
+        "text_chars": 733
+      },
+      {
+        "page": 306,
+        "text_chars": 770
+      }
+    ]
+  },
+  {
+    "source_url": "https://raw.githubusercontent.com/RedRevolution1949/marx-lenin-stalin-mao/6cd8672dee02faa5a5a8db54df3cedccb7020158/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86%2818%29.pdf",
+    "source_index": "https://github.com/RedRevolution1949/marx-lenin-stalin-mao",
+    "commit": "6cd8672dee02faa5a5a8db54df3cedccb7020158",
+    "git_blob": "9fa40a8fc3e7fe3f129cba778bacde8c88e6f936",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(18).pdf",
+    "bytes": 2515307,
+    "pages": 452,
+    "sha256": "9798af7d10c8cddfe2f9dd19d8d7e041e4a6108130a3defc3dc725f2f2d93745",
+    "samples": [
+      {
+        "page": 1,
+        "text_chars": 0
+      },
+      {
+        "page": 21,
+        "text_chars": 44
+      },
+      {
+        "page": 227,
+        "text_chars": 757
+      }
+    ]
+  },
+  {
+    "source_url": "https://raw.githubusercontent.com/RedRevolution1949/marx-lenin-stalin-mao/6cd8672dee02faa5a5a8db54df3cedccb7020158/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86%2823%29.pdf",
+    "source_index": "https://github.com/RedRevolution1949/marx-lenin-stalin-mao",
+    "commit": "6cd8672dee02faa5a5a8db54df3cedccb7020158",
+    "git_blob": "32616076cb7336232999a2c5dc6202df7b008fbf",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(23).pdf",
+    "bytes": 2942137,
+    "pages": 574,
+    "sha256": "5af1deeb96bb494ab5d2ad6c0173c50d53f25ddc19330fa72c28a32576d54a2f",
+    "samples": [
+      {
+        "page": 1,
+        "text_chars": 0
+      },
+      {
+        "page": 21,
+        "text_chars": 704
+      },
+      {
+        "page": 288,
+        "text_chars": 533
+      }
+    ]
+  },
+  {
+    "source_url": "https://raw.githubusercontent.com/RedRevolution1949/marx-lenin-stalin-mao/6cd8672dee02faa5a5a8db54df3cedccb7020158/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86%2820%29.pdf",
+    "source_index": "https://github.com/RedRevolution1949/marx-lenin-stalin-mao",
+    "commit": "6cd8672dee02faa5a5a8db54df3cedccb7020158",
+    "git_blob": "2bb7992fe6879829e1ead943e9902e94af1670d1",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(20).pdf",
+    "bytes": 6384749,
+    "pages": 599,
+    "sha256": "561e97b7cc455018921bcb8a766fd4f00f4c21f8dccece85e57084f123d9757f",
+    "samples": [
+      {
+        "page": 1,
+        "text_chars": 0
+      },
+      {
+        "page": 21,
+        "text_chars": 579
+      },
+      {
+        "page": 300,
+        "text_chars": 528
+      }
+    ]
+  },
+  {
+    "source_url": "https://raw.githubusercontent.com/RedRevolution1949/marx-lenin-stalin-mao/6cd8672dee02faa5a5a8db54df3cedccb7020158/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86%2825%29.pdf",
+    "source_index": "https://github.com/RedRevolution1949/marx-lenin-stalin-mao",
+    "commit": "6cd8672dee02faa5a5a8db54df3cedccb7020158",
+    "git_blob": "bc65b10dfb81d0e612934d7ba57599c97eac59a1",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(25).pdf",
+    "bytes": 3079945,
+    "pages": 568,
+    "sha256": "77de3cbd00fa4b1540b07f1bae556175a8b4588c6032c625ac876ec2c8cdb8b7",
+    "samples": [
+      {
+        "page": 1,
+        "text_chars": 52
+      },
+      {
+        "page": 21,
+        "text_chars": 214
+      },
+      {
+        "page": 285,
+        "text_chars": 749
+      }
+    ]
+  },
+  {
+    "source_url": "https://raw.githubusercontent.com/RedRevolution1949/marx-lenin-stalin-mao/6cd8672dee02faa5a5a8db54df3cedccb7020158/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86%2827%29.pdf",
+    "source_index": "https://github.com/RedRevolution1949/marx-lenin-stalin-mao",
+    "commit": "6cd8672dee02faa5a5a8db54df3cedccb7020158",
+    "git_blob": "0de3dca4ecbef5b2327bc28cfae70eb66e8c96a1",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(27).pdf",
+    "bytes": 3338056,
+    "pages": 590,
+    "sha256": "3ef288ab0539896b45f5266831ab1e8d57695b934a5580d8e4ebb65e313db02e",
+    "samples": [
+      {
+        "page": 1,
+        "text_chars": 52
+      },
+      {
+        "page": 21,
+        "text_chars": 781
+      },
+      {
+        "page": 296,
+        "text_chars": 767
+      }
+    ]
+  },
+  {
+    "source_url": "https://raw.githubusercontent.com/RedRevolution1949/marx-lenin-stalin-mao/6cd8672dee02faa5a5a8db54df3cedccb7020158/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86%2824%29.pdf",
+    "source_index": "https://github.com/RedRevolution1949/marx-lenin-stalin-mao",
+    "commit": "6cd8672dee02faa5a5a8db54df3cedccb7020158",
+    "git_blob": "9ce56a8211ce7e1341f96ae3686dc505eefc5a1f",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(24).pdf",
+    "bytes": 2873301,
+    "pages": 522,
+    "sha256": "15c9adfefa1f8bd7a20e1d0a4debb1b7e1d44d02ffd29611bfc081f85d2985e0",
+    "samples": [
+      {
+        "page": 1,
+        "text_chars": 52
+      },
+      {
+        "page": 21,
+        "text_chars": 817
+      },
+      {
+        "page": 262,
+        "text_chars": 741
+      }
+    ]
+  },
+  {
+    "source_url": "https://raw.githubusercontent.com/RedRevolution1949/marx-lenin-stalin-mao/6cd8672dee02faa5a5a8db54df3cedccb7020158/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86%2826%29.pdf",
+    "source_index": "https://github.com/RedRevolution1949/marx-lenin-stalin-mao",
+    "commit": "6cd8672dee02faa5a5a8db54df3cedccb7020158",
+    "git_blob": "43b503c36574473e0070dc2c49c4cd87dcdf6171",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(26).pdf",
+    "bytes": 2866264,
+    "pages": 494,
+    "sha256": "b8f8a2ab71e339cb5cfb3123db6c8db08d210017e17b18e90ff4962aec4240b8",
+    "samples": [
+      {
+        "page": 1,
+        "text_chars": 52
+      },
+      {
+        "page": 21,
+        "text_chars": 772
+      },
+      {
+        "page": 248,
+        "text_chars": 274
+      }
+    ]
+  },
+  {
+    "source_url": "https://raw.githubusercontent.com/RedRevolution1949/marx-lenin-stalin-mao/6cd8672dee02faa5a5a8db54df3cedccb7020158/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86%2829%29.pdf",
+    "source_index": "https://github.com/RedRevolution1949/marx-lenin-stalin-mao",
+    "commit": "6cd8672dee02faa5a5a8db54df3cedccb7020158",
+    "git_blob": "c52ae36050239829c400363db7105130905729c9",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(29).pdf",
+    "bytes": 2916555,
+    "pages": 606,
+    "sha256": "ff4ff2225e3658d7e368c800537d0d1e828c366d4aac3c6a8f349f470c005249",
+    "samples": [
+      {
+        "page": 1,
+        "text_chars": 0
+      },
+      {
+        "page": 21,
+        "text_chars": 749
+      },
+      {
+        "page": 304,
+        "text_chars": 493
+      }
+    ]
+  },
+  {
+    "source_url": "https://raw.githubusercontent.com/RedRevolution1949/marx-lenin-stalin-mao/6cd8672dee02faa5a5a8db54df3cedccb7020158/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86%2828%29.pdf",
+    "source_index": "https://github.com/RedRevolution1949/marx-lenin-stalin-mao",
+    "commit": "6cd8672dee02faa5a5a8db54df3cedccb7020158",
+    "git_blob": "545d39ca34759420ea17afa6593fe181f1dc3fde",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(28).pdf",
+    "bytes": 2781341,
+    "pages": 511,
+    "sha256": "66a63ffdb4b5a2b2b28eec4beb5874b67f027a9644b3fc0c72acce55a06373c7",
+    "samples": [
+      {
+        "page": 1,
+        "text_chars": 0
+      },
+      {
+        "page": 21,
+        "text_chars": 83
+      },
+      {
+        "page": 256,
+        "text_chars": 748
+      }
+    ]
+  },
+  {
+    "source_url": "https://raw.githubusercontent.com/RedRevolution1949/marx-lenin-stalin-mao/6cd8672dee02faa5a5a8db54df3cedccb7020158/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86%2831%29.pdf",
+    "source_index": "https://github.com/RedRevolution1949/marx-lenin-stalin-mao",
+    "commit": "6cd8672dee02faa5a5a8db54df3cedccb7020158",
+    "git_blob": "85abee2dc10d2f08c2a41e010370bd54783eff55",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(31).pdf",
+    "bytes": 915055,
+    "pages": 144,
+    "sha256": "d95b187aa4b83c70552620300d843cfdad91a094d7bba35b2a1a470c4b3afd6a",
+    "samples": [
+      {
+        "page": 1,
+        "text_chars": 52
+      },
+      {
+        "page": 21,
+        "text_chars": 818
+      },
+      {
+        "page": 73,
+        "text_chars": 717
+      }
+    ]
+  },
+  {
+    "source_url": "https://raw.githubusercontent.com/RedRevolution1949/marx-lenin-stalin-mao/6cd8672dee02faa5a5a8db54df3cedccb7020158/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86%2830%29.pdf",
+    "source_index": "https://github.com/RedRevolution1949/marx-lenin-stalin-mao",
+    "commit": "6cd8672dee02faa5a5a8db54df3cedccb7020158",
+    "git_blob": "0546ee25755f1b0c15b8c539eced2ecdfcee84b0",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(30).pdf",
+    "bytes": 2558277,
+    "pages": 516,
+    "sha256": "8bdff857e78e0375b421e4416f478370a2183496a3c65a68ce416e2f45d89ab7",
+    "samples": [
+      {
+        "page": 1,
+        "text_chars": 0
+      },
+      {
+        "page": 21,
+        "text_chars": 808
+      },
+      {
+        "page": 259,
+        "text_chars": 165
+      }
+    ]
+  },
+  {
+    "source_url": "https://raw.githubusercontent.com/RedRevolution1949/marx-lenin-stalin-mao/6cd8672dee02faa5a5a8db54df3cedccb7020158/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86%2833%29.pdf",
+    "source_index": "https://github.com/RedRevolution1949/marx-lenin-stalin-mao",
+    "commit": "6cd8672dee02faa5a5a8db54df3cedccb7020158",
+    "git_blob": "42fdaca348534c6b7399f5a67aa4428cbffdcf3e",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(33).pdf",
+    "bytes": 3023161,
+    "pages": 581,
+    "sha256": "571754059ef6448bcfcba7a475371236526dc4ac5dbcfeec81d380d77cb5462c",
+    "samples": [
+      {
+        "page": 1,
+        "text_chars": 52
+      },
+      {
+        "page": 21,
+        "text_chars": 619
+      },
+      {
+        "page": 291,
+        "text_chars": 824
+      }
+    ]
+  },
+  {
+    "source_url": "https://raw.githubusercontent.com/RedRevolution1949/marx-lenin-stalin-mao/6cd8672dee02faa5a5a8db54df3cedccb7020158/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86%2832%29.pdf",
+    "source_index": "https://github.com/RedRevolution1949/marx-lenin-stalin-mao",
+    "commit": "6cd8672dee02faa5a5a8db54df3cedccb7020158",
+    "git_blob": "68a015cc30ddba3ae9f846f2f16667d880d31442",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(32).pdf",
+    "bytes": 2902022,
+    "pages": 517,
+    "sha256": "d34c247b2919bb5121102b14b86de7f4f72da89e3e709a73cbf9f5005eb1871c",
+    "samples": [
+      {
+        "page": 1,
+        "text_chars": 52
+      },
+      {
+        "page": 21,
+        "text_chars": 605
+      },
+      {
+        "page": 259,
+        "text_chars": 699
+      }
+    ]
+  },
+  {
+    "source_url": "https://raw.githubusercontent.com/RedRevolution1949/marx-lenin-stalin-mao/6cd8672dee02faa5a5a8db54df3cedccb7020158/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86%2835%29.pdf",
+    "source_index": "https://github.com/RedRevolution1949/marx-lenin-stalin-mao",
+    "commit": "6cd8672dee02faa5a5a8db54df3cedccb7020158",
+    "git_blob": "407f75ea6808da9bea5e344cf0e66797b131335b",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(35).pdf",
+    "bytes": 3340734,
+    "pages": 668,
+    "sha256": "2c92b718edb4ca2c28e7b4f54bcfa1727f9e102f45570ba33388ae146dfdb882",
+    "samples": [
+      {
+        "page": 1,
+        "text_chars": 52
+      },
+      {
+        "page": 21,
+        "text_chars": 800
+      },
+      {
+        "page": 335,
+        "text_chars": 790
+      }
+    ]
+  },
+  {
+    "source_url": "https://raw.githubusercontent.com/RedRevolution1949/marx-lenin-stalin-mao/6cd8672dee02faa5a5a8db54df3cedccb7020158/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86%2834%29.pdf",
+    "source_index": "https://github.com/RedRevolution1949/marx-lenin-stalin-mao",
+    "commit": "6cd8672dee02faa5a5a8db54df3cedccb7020158",
+    "git_blob": "a45abbcd294d20ae7cccc6a5f8da4311bc767cae",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(34).pdf",
+    "bytes": 3185408,
+    "pages": 650,
+    "sha256": "735c26efe84f99f07339883bb48af97dd69f4e209c7ec0428968d0910dfaa3af",
+    "samples": [
+      {
+        "page": 1,
+        "text_chars": 52
+      },
+      {
+        "page": 21,
+        "text_chars": 764
+      },
+      {
+        "page": 326,
+        "text_chars": 473
+      }
+    ]
+  },
+  {
+    "source_url": "https://raw.githubusercontent.com/RedRevolution1949/marx-lenin-stalin-mao/6cd8672dee02faa5a5a8db54df3cedccb7020158/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86%2837%29.pdf",
+    "source_index": "https://github.com/RedRevolution1949/marx-lenin-stalin-mao",
+    "commit": "6cd8672dee02faa5a5a8db54df3cedccb7020158",
+    "git_blob": "70df85e4fe793bc60628bbd8ef2f992b843a254f",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(37).pdf",
+    "bytes": 2927335,
+    "pages": 542,
+    "sha256": "37cbce425b4551ec56b43a214b4f0a26da3ca9c85c9da6adb828caa5cb4267a3",
+    "samples": [
+      {
+        "page": 1,
+        "text_chars": 52
+      },
+      {
+        "page": 21,
+        "text_chars": 774
+      },
+      {
+        "page": 272,
+        "text_chars": 491
+      }
+    ]
+  },
+  {
+    "source_url": "https://raw.githubusercontent.com/RedRevolution1949/marx-lenin-stalin-mao/6cd8672dee02faa5a5a8db54df3cedccb7020158/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86%2836%29.pdf",
+    "source_index": "https://github.com/RedRevolution1949/marx-lenin-stalin-mao",
+    "commit": "6cd8672dee02faa5a5a8db54df3cedccb7020158",
+    "git_blob": "b948dce41e2962be79c2dd05e77dc8a37b63c68c",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(36).pdf",
+    "bytes": 2598038,
+    "pages": 510,
+    "sha256": "aea5c0bd5ebdf93999d757a1c3f05dd2a47a77fb76f0d373d52e0cb1a6ae08fa",
+    "samples": [
+      {
+        "page": 1,
+        "text_chars": 52
+      },
+      {
+        "page": 21,
+        "text_chars": 812
+      },
+      {
+        "page": 256,
+        "text_chars": 477
+      }
+    ]
+  },
+  {
+    "source_url": "https://raw.githubusercontent.com/RedRevolution1949/marx-lenin-stalin-mao/6cd8672dee02faa5a5a8db54df3cedccb7020158/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86%2838%29.pdf",
+    "source_index": "https://github.com/RedRevolution1949/marx-lenin-stalin-mao",
+    "commit": "6cd8672dee02faa5a5a8db54df3cedccb7020158",
+    "git_blob": "0e6d0a4a8201162d22767db598ea9ddbb663953c",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(38).pdf",
+    "bytes": 2549458,
+    "pages": 467,
+    "sha256": "1468d0460bc6d2958b4302ed31d234571dd1eb05a79e0094a45f214f44a0da61",
+    "samples": [
+      {
+        "page": 1,
+        "text_chars": 52
+      },
+      {
+        "page": 21,
+        "text_chars": 798
+      },
+      {
+        "page": 234,
+        "text_chars": 751
+      }
+    ]
+  },
+  {
+    "source_url": "https://raw.githubusercontent.com/RedRevolution1949/marx-lenin-stalin-mao/6cd8672dee02faa5a5a8db54df3cedccb7020158/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86%2840%29.pdf",
+    "source_index": "https://github.com/RedRevolution1949/marx-lenin-stalin-mao",
+    "commit": "6cd8672dee02faa5a5a8db54df3cedccb7020158",
+    "git_blob": "5a1cc99f896e4963d209cfb18a55a69ff5ddf46f",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(40).pdf",
+    "bytes": 2988683,
+    "pages": 581,
+    "sha256": "aa28b9d5d6e8873aeb8558da833522dd33ec38edab5a7080362815f4d1801941",
+    "samples": [
+      {
+        "page": 1,
+        "text_chars": 52
+      },
+      {
+        "page": 21,
+        "text_chars": 800
+      },
+      {
+        "page": 291,
+        "text_chars": 656
+      }
+    ]
+  },
+  {
+    "source_url": "https://raw.githubusercontent.com/RedRevolution1949/marx-lenin-stalin-mao/6cd8672dee02faa5a5a8db54df3cedccb7020158/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86%2843%29.pdf",
+    "source_index": "https://github.com/RedRevolution1949/marx-lenin-stalin-mao",
+    "commit": "6cd8672dee02faa5a5a8db54df3cedccb7020158",
+    "git_blob": "d90151e996cfe0dba5c5cfd62d89e57b2d9a65c3",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(43).pdf",
+    "bytes": 3425449,
+    "pages": 678,
+    "sha256": "bc6ebcc8b9348e104341119666981263dd32f6c6b9bbeaf7b7fd12c99269b4c4",
+    "samples": [
+      {
+        "page": 1,
+        "text_chars": 52
+      },
+      {
+        "page": 21,
+        "text_chars": 808
+      },
+      {
+        "page": 340,
+        "text_chars": 185
+      }
+    ]
+  },
+  {
+    "source_url": "https://raw.githubusercontent.com/RedRevolution1949/marx-lenin-stalin-mao/6cd8672dee02faa5a5a8db54df3cedccb7020158/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86%2841%29.pdf",
+    "source_index": "https://github.com/RedRevolution1949/marx-lenin-stalin-mao",
+    "commit": "6cd8672dee02faa5a5a8db54df3cedccb7020158",
+    "git_blob": "5dbd0254f45ac626939e6c94ca9eb0ca474895ab",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(41).pdf",
+    "bytes": 2772184,
+    "pages": 525,
+    "sha256": "3f083441f26d95d2868900f7de8433fc4196e06b73d5edb70bdfd9e3c287931a",
+    "samples": [
+      {
+        "page": 1,
+        "text_chars": 52
+      },
+      {
+        "page": 21,
+        "text_chars": 793
+      },
+      {
+        "page": 263,
+        "text_chars": 481
+      }
+    ]
+  },
+  {
+    "source_url": "https://raw.githubusercontent.com/RedRevolution1949/marx-lenin-stalin-mao/6cd8672dee02faa5a5a8db54df3cedccb7020158/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86%2839%29.pdf",
+    "source_index": "https://github.com/RedRevolution1949/marx-lenin-stalin-mao",
+    "commit": "6cd8672dee02faa5a5a8db54df3cedccb7020158",
+    "git_blob": "9a6d0d50cad5374407f2a0e8082ef65f32b4dec0",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(39).pdf",
+    "bytes": 3126443,
+    "pages": 600,
+    "sha256": "b78ee94086c8d924ee84466ee346c8e3b51b18fe77dbaa77f8f5caedf148923c",
+    "samples": [
+      {
+        "page": 1,
+        "text_chars": 52
+      },
+      {
+        "page": 21,
+        "text_chars": 761
+      },
+      {
+        "page": 301,
+        "text_chars": 421
+      }
+    ]
+  },
+  {
+    "source_url": "https://raw.githubusercontent.com/RedRevolution1949/marx-lenin-stalin-mao/6cd8672dee02faa5a5a8db54df3cedccb7020158/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86%2842%29.pdf",
+    "source_index": "https://github.com/RedRevolution1949/marx-lenin-stalin-mao",
+    "commit": "6cd8672dee02faa5a5a8db54df3cedccb7020158",
+    "git_blob": "b5d75b562f5f3251815acc638c24e41ba3e9451d",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(42).pdf",
+    "bytes": 3285657,
+    "pages": 702,
+    "sha256": "32409f411bf13132e79f7376706b1c94322a733b14e33781bcb14781e011fcb6",
+    "samples": [
+      {
+        "page": 1,
+        "text_chars": 52
+      },
+      {
+        "page": 21,
+        "text_chars": 262
+      },
+      {
+        "page": 352,
+        "text_chars": 315
+      }
+    ]
+  },
+  {
+    "source_url": "https://raw.githubusercontent.com/RedRevolution1949/marx-lenin-stalin-mao/6cd8672dee02faa5a5a8db54df3cedccb7020158/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86%2844%29.pdf",
+    "source_index": "https://github.com/RedRevolution1949/marx-lenin-stalin-mao",
+    "commit": "6cd8672dee02faa5a5a8db54df3cedccb7020158",
+    "git_blob": "143df60473f39eb65e58ef88a646cb1f7d3dbe13",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(44).pdf",
+    "bytes": 3349001,
+    "pages": 655,
+    "sha256": "a1d588f892ca95e1583ab4d5b46b2022e860b026e2df2dbaddd20807e331d7e0",
+    "samples": [
+      {
+        "page": 1,
+        "text_chars": 52
+      },
+      {
+        "page": 21,
+        "text_chars": 994
+      },
+      {
+        "page": 328,
+        "text_chars": 439
+      }
+    ]
+  },
+  {
+    "source_url": "https://raw.githubusercontent.com/RedRevolution1949/marx-lenin-stalin-mao/6cd8672dee02faa5a5a8db54df3cedccb7020158/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86%2846%29.pdf",
+    "source_index": "https://github.com/RedRevolution1949/marx-lenin-stalin-mao",
+    "commit": "6cd8672dee02faa5a5a8db54df3cedccb7020158",
+    "git_blob": "8e58b98204aaa741776af170e28d77511d7622d3",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(46).pdf",
+    "bytes": 3473229,
+    "pages": 645,
+    "sha256": "da1a97e9cd946c99fb24b96c113c9383c1fa9709c071eb6188cf808c6faf7bd8",
+    "samples": [
+      {
+        "page": 1,
+        "text_chars": 52
+      },
+      {
+        "page": 21,
+        "text_chars": 1011
+      },
+      {
+        "page": 323,
+        "text_chars": 772
+      }
+    ]
+  },
+  {
+    "source_url": "https://raw.githubusercontent.com/RedRevolution1949/marx-lenin-stalin-mao/6cd8672dee02faa5a5a8db54df3cedccb7020158/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86%2845%29.pdf",
+    "source_index": "https://github.com/RedRevolution1949/marx-lenin-stalin-mao",
+    "commit": "6cd8672dee02faa5a5a8db54df3cedccb7020158",
+    "git_blob": "473ad2a940160e239cff8e854fa4a42cac3a0aaf",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(45).pdf",
+    "bytes": 2567266,
+    "pages": 479,
+    "sha256": "373be6515805dab46b59f96324982a18d5f5155a33b95ab2577af74af66a3e00",
+    "samples": [
+      {
+        "page": 1,
+        "text_chars": 52
+      },
+      {
+        "page": 21,
+        "text_chars": 828
+      },
+      {
+        "page": 240,
+        "text_chars": 466
+      }
+    ]
+  },
+  {
+    "source_url": "https://raw.githubusercontent.com/RedRevolution1949/marx-lenin-stalin-mao/6cd8672dee02faa5a5a8db54df3cedccb7020158/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86%2847%29.pdf",
+    "source_index": "https://github.com/RedRevolution1949/marx-lenin-stalin-mao",
+    "commit": "6cd8672dee02faa5a5a8db54df3cedccb7020158",
+    "git_blob": "251a23afe9ddfac1a6b20de656b728ada8a25dd2",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(47).pdf",
+    "bytes": 3835547,
+    "pages": 773,
+    "sha256": "c1852937b8067af8ad6d029a5f75372cc677fb80f039ac2b6d2b71ac4f7462e0",
+    "samples": [
+      {
+        "page": 1,
+        "text_chars": 52
+      },
+      {
+        "page": 21,
+        "text_chars": 959
+      },
+      {
+        "page": 387,
+        "text_chars": 842
+      }
+    ]
+  },
+  {
+    "source_url": "https://raw.githubusercontent.com/RedRevolution1949/marx-lenin-stalin-mao/6cd8672dee02faa5a5a8db54df3cedccb7020158/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86%2848%29.pdf",
+    "source_index": "https://github.com/RedRevolution1949/marx-lenin-stalin-mao",
+    "commit": "6cd8672dee02faa5a5a8db54df3cedccb7020158",
+    "git_blob": "7faec175725a44a07b00eeda2322cd47e935a9ba",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(48).pdf",
+    "bytes": 3871536,
+    "pages": 942,
+    "sha256": "c191e30102d26cb226ab82e75b904fbc3929713c739ecb6a90a5bbb3475f34cd",
+    "samples": [
+      {
+        "page": 1,
+        "text_chars": 52
+      },
+      {
+        "page": 21,
+        "text_chars": 1033
+      },
+      {
+        "page": 472,
+        "text_chars": 340
+      }
+    ]
+  },
+  {
+    "source_url": "https://raw.githubusercontent.com/RedRevolution1949/marx-lenin-stalin-mao/6cd8672dee02faa5a5a8db54df3cedccb7020158/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86%2850%29.pdf",
+    "source_index": "https://github.com/RedRevolution1949/marx-lenin-stalin-mao",
+    "commit": "6cd8672dee02faa5a5a8db54df3cedccb7020158",
+    "git_blob": "ac278655b06f3b2a633d540d1150004fed349c9c",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(50).pdf",
+    "bytes": 3105210,
+    "pages": 697,
+    "sha256": "57bbc0b18a3a446a7e7d2e56fb8864837596519b7d9ae05346dbe390d8ca3676",
+    "samples": [
+      {
+        "page": 1,
+        "text_chars": 0
+      },
+      {
+        "page": 21,
+        "text_chars": 968
+      },
+      {
+        "page": 349,
+        "text_chars": 442
+      }
+    ]
+  },
+  {
+    "source_url": "https://raw.githubusercontent.com/RedRevolution1949/marx-lenin-stalin-mao/6cd8672dee02faa5a5a8db54df3cedccb7020158/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86%2849%29.pdf",
+    "source_index": "https://github.com/RedRevolution1949/marx-lenin-stalin-mao",
+    "commit": "6cd8672dee02faa5a5a8db54df3cedccb7020158",
+    "git_blob": "66d8073c606c35ad7c74dde75d5bb772885fed6e",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(49).pdf",
+    "bytes": 3523206,
+    "pages": 836,
+    "sha256": "c789661fb12f4543f363dc5dac55d8a6800d8bd2fb4075ed1b030d27869b8baa",
+    "samples": [
+      {
+        "page": 1,
+        "text_chars": 52
+      },
+      {
+        "page": 21,
+        "text_chars": 1084
+      },
+      {
+        "page": 419,
+        "text_chars": 454
+      }
+    ]
+  },
+  {
+    "source_url": "https://raw.githubusercontent.com/RedRevolution1949/marx-lenin-stalin-mao/6cd8672dee02faa5a5a8db54df3cedccb7020158/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86%2851%29.pdf",
+    "source_index": "https://github.com/RedRevolution1949/marx-lenin-stalin-mao",
+    "commit": "6cd8672dee02faa5a5a8db54df3cedccb7020158",
+    "git_blob": "7ef2e739edcce1bc44dd03e7b129805c3b425afe",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(51).pdf",
+    "bytes": 2790975,
+    "pages": 708,
+    "sha256": "d18c423460cb816849bf184632442fd4629be68218330ce9ede7c845a845bc37",
+    "samples": [
+      {
+        "page": 1,
+        "text_chars": 0
+      },
+      {
+        "page": 21,
+        "text_chars": 955
+      },
+      {
+        "page": 355,
+        "text_chars": 220
+      }
+    ]
+  },
+  {
+    "source_url": "https://raw.githubusercontent.com/RedRevolution1949/marx-lenin-stalin-mao/6cd8672dee02faa5a5a8db54df3cedccb7020158/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86%2853%29.pdf",
+    "source_index": "https://github.com/RedRevolution1949/marx-lenin-stalin-mao",
+    "commit": "6cd8672dee02faa5a5a8db54df3cedccb7020158",
+    "git_blob": "7095620e798fe9a8cadbd8dff3871fc873be8623",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(53).pdf",
+    "bytes": 4000796,
+    "pages": 669,
+    "sha256": "d5cd2b1e9c590e250df556bc86eaf98055786294c147492131c216b3f1c77de7",
+    "samples": [
+      {
+        "page": 1,
+        "text_chars": 0
+      },
+      {
+        "page": 21,
+        "text_chars": 874
+      },
+      {
+        "page": 335,
+        "text_chars": 652
+      }
+    ]
+  },
+  {
+    "source_url": "https://raw.githubusercontent.com/RedRevolution1949/marx-lenin-stalin-mao/6cd8672dee02faa5a5a8db54df3cedccb7020158/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86/%E5%88%97%E5%AE%81%E5%85%A8%E9%9B%86%2852%29.pdf",
+    "source_index": "https://github.com/RedRevolution1949/marx-lenin-stalin-mao",
+    "commit": "6cd8672dee02faa5a5a8db54df3cedccb7020158",
+    "git_blob": "c46bb462e3f5720bdc786405f871164b893c8a51",
+    "file": "列宁全集/列宁全集（第二版）/列宁全集(52).pdf",
+    "bytes": 3414976,
+    "pages": 761,
+    "sha256": "7d7adfc4dfb317ad8186edd634a0ae7062c98099747da1bbb7a38dd3585594a3",
+    "samples": [
+      {
+        "page": 1,
+        "text_chars": 0
+      },
+      {
+        "page": 21,
+        "text_chars": 1104
+      },
+      {
+        "page": 381,
+        "text_chars": 388
+      }
+    ]
+  }
+]

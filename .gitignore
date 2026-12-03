@@ -1,0 +1,29 @@
+# Local collections and original documents
+/RMRB/
+*.pdf
+*.pdf.*
+*.zip
+*.rar
+*.7z
+*.part
+*.docx
+
+# Generated indexes, OCR caches, logs, and model weights
+/阅读搜索/data/
+/阅读搜索/deploy/library/
+/阅读搜索/deploy/state/
+/阅读搜索/deploy/corpus-manifest.json
+*.sqlite*
+*.gguf
+*.onnx
+*.dll
+*.log
+*.pid
+**/__pycache__/
+*.py[cod]
+
+# Local editor and deployment secrets
+/.codex-tmp/
+.env
+.env.*
+!/阅读搜索/deploy/.env.example

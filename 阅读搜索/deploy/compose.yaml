@@ -1,0 +1,69 @@
+services:
+  app:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    restart: unless-stopped
+    environment:
+      DATA_DIR: /app/data
+      LIBRARY_ROOT: /library
+      ALLOWED_HOSTS: ${DOMAIN},127.0.0.1
+      TRUST_PROXY: "1"
+      LOCAL_AI_URL: http://model:8790
+    volumes:
+      - ./library:/library:ro
+      - ./state:/app/data
+    expose:
+      - "8000"
+    networks:
+      - backend
+
+  model:
+    image: ghcr.io/ggml-org/llama.cpp:server
+    restart: unless-stopped
+    command:
+      - -m
+      - /models/Qwen2.5-1.5B-Instruct-Q3_K_M.gguf
+      - --host
+      - 0.0.0.0
+      - --port
+      - "8790"
+      - -c
+      - "8192"
+      - -t
+      - ${MODEL_THREADS:-8}
+      - --parallel
+      - "1"
+      - --alias
+      - qwen25-15b-q3-local
+    volumes:
+      - ./state/local-ai/Qwen2.5-1.5B-Instruct-Q3_K_M.gguf:/models/Qwen2.5-1.5B-Instruct-Q3_K_M.gguf:ro
+    networks:
+      - backend
+
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    environment:
+      DOMAIN: ${DOMAIN}
+      DEPLOY_USER: ${DEPLOY_USER}
+      DEPLOY_PASSWORD_HASH: ${DEPLOY_PASSWORD_HASH}
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      - app
+    networks:
+      - backend
+
+networks:
+  backend:
+
+volumes:
+  caddy_data:
+  caddy_config:

@@ -1,0 +1,36 @@
+<section class="timeline-tools" aria-label="时间轴筛选">
+  <form id="timeline-filters">
+    <label class="wide">查找著作<input id="tl-query" type="search" placeholder="书名、背景或内容关键词"></label>
+    <label>作者<select id="tl-author"><option value="">全部作者</option><option>马克思</option><option>恩格斯</option><option>列宁</option><option>毛泽东</option></select></label>
+    <label>时间依据<select id="tl-basis"><option value="all">写作／题注优先</option><option value="written">写作、讲演时间</option><option value="published">发表、出版时间</option></select></label>
+    <label>从<input id="tl-from" type="number" min="1700" max="2099" placeholder="年份"></label>
+    <label>至<input id="tl-to" type="number" min="1700" max="2099" placeholder="年份"></label>
+    <label>整理状态<select id="tl-status"><option value="">全部条目</option><option value="guide">有导读</option><option value="draft">待核对</option><option value="reviewed">已人工核对</option></select></label>
+    <button class="primary" type="submit">筛选</button><button class="plain" type="reset">重置</button>
+  </form>
+  <div class="timeline-actions"><span id="timeline-count" role="status">正在读取时间轴…</span><div><button id="timeline-discover" class="secondary">更新主要著作</button><button id="timeline-add" class="primary">＋ 新增主要著作</button><a class="secondary" href="/api/timeline/export">导出年表</a></div></div>
+  <p id="timeline-job" class="fineprint" role="status"></p>
+</section>
+<p class="timeline-note">时间轴收录主要理论著作与代表性文章，批语、谈话、批注、书信、电报等零散材料不列入。写作与出版时间分别记录；新增主要著作可手动补充。</p>
+<nav id="timeline-eras" class="era-nav" aria-label="跳转年代"></nav>
+<div id="timeline-list" class="timeline-list" aria-live="polite"></div>
+<button id="timeline-more" class="secondary" hidden>继续显示</button>
+<dialog id="work-editor" class="work-editor">
+  <div class="dialog-header"><h2 id="work-editor-title">新增著作条目</h2><button class="icon-button" type="button" id="work-cancel" aria-label="关闭">×</button></div>
+  <form id="work-form">
+    <div class="work-fields">
+      <label class="wide">著作名称<input name="title" required maxlength="160"></label>
+      <label>作者<select name="authors"><option>马克思</option><option>恩格斯</option><option>马克思、恩格斯</option><option>列宁</option><option>毛泽东</option></select></label>
+      <label>整理状态<select name="status"><option value="draft">待核对</option><option value="guide">有导读</option><option value="reviewed">已人工核对</option></select></label>
+      <label>写作／讲演时间<input name="written" placeholder="例如：1938年5—6月（讲演）"></label>
+      <label>发表／出版时间<input name="published" placeholder="未知留空；可注明连载、初版或修订版"></label>
+      <label class="wide">原文题注时间<input name="heading_date" placeholder="仅记录题注，不自动等同首次发表"></label>
+      {% for key,label in [('background','背景'),('purpose','目的'),('content','主要内容'),('significance','意义'),('evidence','日期及内容依据摘录'),('notes','版本或核对说明')] %}
+      <label class="wide">{{ label }}<textarea name="{{ key }}" rows="3" maxlength="4000"></textarea></label>
+      {% endfor %}
+    </div>
+    <fieldset class="source-picker"><legend>关联本地原文</legend><div class="source-search"><input id="work-source-query" placeholder="输入文件名称查找 PDF" aria-label="原文文件名称"><button id="work-source-search" type="button" class="secondary">查找</button></div><div id="work-source-options"></div><div id="work-sources"></div></fieldset>
+    <p id="work-error" class="error" role="alert" hidden></p>
+    <div class="dialog-actions"><button type="submit" class="primary" id="work-save">保存条目</button><button type="button" class="secondary" id="work-suggest">根据原文辅助整理</button><span class="fineprint">修改会保留历史版本；再次发现资料不会覆盖手动编辑。</span></div>
+  </form>
+</dialog>

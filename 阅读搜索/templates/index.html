@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>旗帜 · {% if page == "timeline" %}著作时间轴{% elif page == "assistant" %}资料问答{% elif page == "catalog" %}全部资料{% else %}本地文献库{% endif %}</title>
+  <link rel="stylesheet" href="/static/style.css?v=20261109catalog1">
+  <link rel="stylesheet" href="/static/archive.css?v=20261109catalog1">
+</head>
+<body data-page="{{ page }}">
+<aside class="sidebar">
+  <a class="brand" href="/"><span class="brand-icon">旗</span><span>旗帜<small>LOCAL READING ROOM</small></span></a>
+  <div class="workspace-label">我的资料空间 <span>本地</span></div>
+  <nav aria-label="主导航">
+    <button class="nav-item{% if page == 'library' %} active{% endif %}" data-view="search"><span>⌕</span> 文献搜索</button>
+    <a class="nav-item{% if page == 'catalog' %} active{% endif %}" href="/catalog"><span>▤</span> 全部资料 <b id="nav-count">—</b></a>
+    <button class="nav-item" data-view="bookmarks"><span>☆</span> 我的书签 <b id="bookmark-count">0</b></button>
+    <a class="nav-item{% if page == 'timeline' %} active{% endif %}" href="/timeline"><span>◷</span> 著作时间轴</a>
+    <a class="nav-item{% if page == 'assistant' %} active{% endif %}" href="/assistant"><span>✧</span> 资料问答</a>
+  </nav>
+  <div class="sidebar-divider"></div>
+  <div class="section-label">资料分类</div>
+  <nav class="category-tree" aria-label="资料分类">
+  {% for item in categories %}
+    <button class="category-item{% if item.children %} category-parent{% endif %}" data-category="{{ item.name }}"{% if item.children %} aria-expanded="false" aria-controls="category-{{ loop.index }}"{% endif %}><i class="dot {% if loop.first %}red{% else %}green{% endif %}"></i>{{ item.name }}<span>{% if item.children %}⌄{% else %}{{ item.hint }}{% endif %}</span></button>
+    {% if item.children %}
+    <div class="category-children" id="category-{{ loop.index }}" hidden>
+      {% for child in item.children %}<button class="category-child" data-category="{{ child }}">{{ child }}</button>{% endfor %}
+    </div>
+    {% endif %}
+  {% endfor %}
+  </nav>
+  <div class="index-card">
+    <div class="index-title"><span id="status-dot" class="pulse"></span><strong id="phase">正在连接资料库</strong></div>
+    <p id="index-summary">读取本地目录与索引</p>
+    <div class="progress"><span id="progress-bar"></span></div>
+    <p id="current-file" class="current-file"></p>
+    <button id="manage-index" class="plain">管理索引 <span>↗</span></button>
+  </div>
+  <div class="local-note"><span>◉</span><div>资料保存在本机<small>无需上传文件 · 离线阅读</small></div></div>
+</aside>
+<main>
+  <header class="topbar"><span>资料空间 <i>/</i> <b id="breadcrumb">{% if page == "timeline" %}著作时间轴{% elif page == "assistant" %}资料问答{% elif page == "catalog" %}全部资料{% else %}文献搜索{% endif %}</b></span><div><button id="manage-index-top" class="quiet">索引管理</button><button id="rescan" class="quiet">↻ 更新资料库</button></div></header>
+  <div class="main-body">
+    <div class="archive-banner"><span>理论文库 · 从原文出发</span><b>阅读 · 思考 · 求证</b></div>
+    <div class="heading-line"><h1 id="page-title">{% if page == "timeline" %}著作时间轴{% elif page == "assistant" %}资料问答{% elif page == "catalog" %}全部资料{% else %}旗帜{% endif %}</h1><span class="edition">CLASSICS / ARCHIVE</span></div>
+    <p class="intro" id="intro">{% if page == "timeline" %}把著作放回历史中：读懂何时写、为何写，以及它讨论了什么。{% elif page == "assistant" %}从著作、时间与问题出发，让每个答案都能回到原文。{% elif page == "catalog" %}按系列看著作，按年份看报刊。从馆藏目录出发，找到想读的资料。{% else %}在历史报刊与理论文献中，找到值得细读的那一页。{% endif %}</p>
+    {% if page == "assistant" %}
+    <section class="ai-panel" aria-label="本地 AI 助手">
+      <div class="ai-heading"><div><span class="eyebrow">LOCAL AI · OFFLINE</span><h2>本地 AI · 资料问答</h2></div><span id="ai-status" class="ai-status" role="status">检查模型中…</span></div>
+      <p class="fineprint">根据本机资料查询人物、文章与时间，也可以在阅读器中总结指定页。回答附原文，可点击核对。</p>
+      <div class="question-examples"><button type="button" data-question="国家与革命什么时候写的，何时出版？">著作时间</button><button type="button" data-question="论持久战的背景、目的和主要内容是什么？">背景与内容</button><button type="button" data-question="如何理解剩余价值？">概念解释</button><button type="button" data-question="实践论与矛盾论有哪些区别？">比较阅读</button></div>
+      <form id="ai-form"><label class="sr-only" for="ai-question">向资料库提问</label><textarea id="ai-question" rows="2" maxlength="500" required placeholder="例如：列宁什么时候写了《国家与革命》，何时出版？"></textarea><button id="ai-submit" class="primary" type="submit">查询资料 →</button></form>
+      <div class="ai-options"><label>检索范围 <select id="ai-category"><option value="">全部资料（自动识别作者）</option>{% for item in categories %}<option value="{{ item.name }}">{{ item.name }}</option>{% for child in item.children %}<option value="{{ child }}">　{{ child }}</option>{% endfor %}{% endfor %}</select></label><button type="button" class="plain" id="ai-status-refresh">刷新模型状态</button></div>
+      <div id="ai-answer" class="ai-answer" role="status" aria-live="polite" hidden></div><p id="ai-note" class="fineprint" hidden></p><div id="ai-sources" class="ai-sources" hidden></div>
+    </section>
+    {% endif %}
+    {% if page == "timeline" %}{% include "timeline.html" %}{% endif %}
+    {% if page == "catalog" %}{% include "catalog.html" %}{% endif %}
+    <div id="library-view"{% if page != "library" %} hidden{% endif %}>
+    <section class="search-panel" aria-label="搜索和筛选">
+      <form id="search-form" class="search-bar"><span class="search-icon">⌕</span><input id="query" type="search" placeholder="搜索关键词、人物、事件……" aria-label="搜索关键词" autocomplete="off"><kbd>Enter ↵</kbd><button class="primary" type="submit">搜索文献 <span>→</span></button></form>
+      <div class="filters">
+        <label>范围 <select id="kind"><option value="content">正文内容</option><option value="files">文件名称</option></select></label>
+        <label>分类 <select id="category"><option value="">全部资料</option>{% for item in categories %}<option value="{{ item.name }}">{{ item.name }}</option>{% for child in item.children %}<option value="{{ child }}">　{{ child }}</option>{% endfor %}{% endfor %}</select></label>
+        <label>年份 <select id="year"><option value="">全部年份</option></select></label>
+        <label>匹配 <select id="mode"><option value="all">包含全部关键词</option><option value="any">包含任一关键词</option></select></label>
+        <button id="clear" type="button" class="plain">重置</button>
+      </div>
+    </section>
+    <div id="search-hint" class="hint"><span>搜索小提示</span> 多个关键词用空格分隔；例如 <button data-query="社会主义 建设">社会主义 建设</button>。结果按 PDF 页码定位。</div>
+    <section class="stats-row" aria-label="资料库统计">
+      <div><span>馆藏文献</span><strong id="stat-docs">—</strong><small>份本地资料</small></div>
+      <div><span>可检索正文</span><strong id="stat-pages">—</strong><small>页已建立索引</small></div>
+      <div><span>时间跨度</span><strong id="stat-years">1946—2023</strong><small>按年份筛选阅读</small></div>
+    </section>
+    <div id="coverage" class="coverage" role="status"></div>
+    <section class="results-area" aria-label="文献列表">
+      <div class="results-heading"><div><h2 id="results-title">馆藏一览</h2><span id="result-count">正在读取资料</span></div><span id="results-meta">点击资料即可阅读原文</span></div>
+      <div id="results" aria-live="polite"></div>
+      <div id="pagination" class="pagination" hidden><button id="prev-results" class="secondary">← 上一页</button><span id="page-count"></span><button id="next-results" class="secondary">下一页 →</button></div>
+    </section>
+    </div>
+    <footer>旗帜 · 本地文献阅读与搜索 <span>让资料有迹可循，让阅读从容发生。</span></footer>
+  </div>
+</main>
+<dialog id="index-dialog"><div class="dialog-header"><div><span class="eyebrow">ARCHIVE INDEX</span><h2>资料库索引</h2></div><button class="icon-button" data-close="index-dialog" aria-label="关闭">×</button></div><p>先提取 PDF 原有文字，再在后台识别扫描页。已完成的索引会自动保留。</p><div id="index-details" class="details"></div><div id="index-error" class="error" hidden></div><div class="dialog-actions"><button id="pause" class="secondary">暂停索引</button><button id="toggle-ocr" class="secondary">暂停扫描识别</button><button id="dialog-rescan" class="primary">重新扫描目录</button></div><p class="fineprint">首次处理整套资料需要较长时间。关闭服务后，下次启动会继续处理；识别文字可能有误，请以原页为准。</p></dialog>
+<dialog id="reader" class="reader"><div class="reader-header"><div><span class="eyebrow" id="reader-category">文献阅读</span><h2 id="reader-title"></h2><p id="reader-path"></p></div><button class="icon-button" id="reader-close" aria-label="关闭阅读器">×</button></div><div class="reader-toolbar"><div class="page-controls"><button id="page-prev" class="secondary" aria-label="上一页">←</button><label>第 <input type="number" id="page-number" min="1" value="1" aria-label="页码"> / <span id="total-pages">—</span> 页</label><button id="page-next" class="secondary" aria-label="下一页">→</button></div><div class="reader-tools"><button id="zoom-out" class="quiet" aria-label="缩小">−</button><button id="zoom-in" class="quiet" aria-label="放大">＋</button><button id="bookmark" class="secondary">☆ 收藏此页</button><button id="priority" class="secondary">优先索引此文献</button><a id="open-pdf" target="_blank" rel="noopener" class="secondary">打开 PDF ↗</a></div></div><div class="reader-content"><div class="page-canvas"><div id="image-loading">正在读取原页…</div><img id="page-image" alt="PDF 原始页面"></div><aside class="text-panel"><div class="text-heading"><h3>本页文字</h3><button id="copy-text" class="plain">复制</button></div><p id="text-status" class="fineprint"></p><div id="page-text"></div><section class="ai-reader-panel" aria-label="总结指定页面"><h3>本地 AI 总结</h3><p class="fineprint">选择连续 1–5 页，按 PDF 页码总结。</p><div class="ai-range"><label>从 <input id="ai-first" type="number" min="1" value="1" aria-label="总结起始页"></label><label>到 <input id="ai-last" type="number" min="1" value="1" aria-label="总结结束页"></label><button id="ai-summary" type="button" class="secondary">总结这些页</button></div><div id="ai-reader-answer" class="ai-answer" role="status" aria-live="polite" hidden></div><p id="ai-reader-note" class="fineprint" hidden></p><div id="ai-reader-sources" class="ai-sources" hidden></div></section><div class="note-area"><label for="bookmark-note">阅读笔记</label><textarea id="bookmark-note" rows="3" placeholder="记录这一页的想法，保存为书签…"></textarea><button id="save-note" class="secondary">保存笔记与书签</button></div></aside></div></dialog>
+<div id="toast" class="toast" role="status" hidden></div>
+<script src="/static/app.js?v=20261109catalog1" defer></script>
+{% if page == "timeline" %}<script src="/static/timeline.js?v=20261109catalog1" defer></script>{% endif %}
+{% if page == "catalog" %}<script src="/static/catalog.js?v=20261109catalog1" defer></script>{% endif %}
+</body></html>

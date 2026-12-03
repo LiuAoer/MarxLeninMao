@@ -1,0 +1,896 @@
+{
+  "source_index": "http://www.mzdbl.cn/maoxuan/index.html",
+  "archive": {
+    "file": "来源压缩包\\建国以来毛泽东文稿1-13.rar",
+    "bytes": 41845769,
+    "sha256": "06b5a6a22bc2bc12d1ebae911590662a6040b27b19eb95b4165ffc00744bcea2",
+    "source_url": "http://www.mzdbl.cn/maoxuan/%E5%BB%BA%E5%9B%BD%E4%BB%A5%E6%9D%A5%E6%AF%9B%E6%B3%BD%E4%B8%9C%E6%96%87%E7%A8%BF1-13.rar"
+  },
+  "files": [
+    {
+      "series": "建国以来毛泽东文稿",
+      "file": "建国以来毛泽东文稿\\建国以来毛泽东文稿 第01册.pdf",
+      "source_archive": "http://www.mzdbl.cn/maoxuan/%E5%BB%BA%E5%9B%BD%E4%BB%A5%E6%9D%A5%E6%AF%9B%E6%B3%BD%E4%B8%9C%E6%96%87%E7%A8%BF1-13.rar",
+      "archive_member": "建国以来毛泽东文稿 [第一册].pdf",
+      "member_crc32": "5c320664",
+      "downloaded_at": "2026-10-24T21:56:26+08:00",
+      "bytes": 11720938,
+      "pages": 827,
+      "sha256": "3b57bec20dabe65cf0faf8b94e80ce521a59582ab39aa764c9b5c8e0de2380ef",
+      "sample_pages": [
+        {
+          "page": 1,
+          "text_chars": 34,
+          "images": 1
+        },
+        {
+          "page": 21,
+          "text_chars": 642,
+          "images": 0
+        },
+        {
+          "page": 414,
+          "text_chars": 406,
+          "images": 0
+        },
+        {
+          "page": 827,
+          "text_chars": 1704,
+          "images": 0
+        }
+      ]
+    },
+    {
+      "series": "建国以来毛泽东文稿",
+      "file": "建国以来毛泽东文稿\\建国以来毛泽东文稿 第02册.pdf",
+      "source_archive": "http://www.mzdbl.cn/maoxuan/%E5%BB%BA%E5%9B%BD%E4%BB%A5%E6%9D%A5%E6%AF%9B%E6%B3%BD%E4%B8%9C%E6%96%87%E7%A8%BF1-13.rar",
+      "archive_member": "建国以来毛泽东文稿 [第二册].pdf",
+      "member_crc32": "444fbb25",
+      "downloaded_at": "2026-10-24T21:50:05+08:00",
+      "bytes": 13039232,
+      "pages": 713,
+      "sha256": "c67f31a47842a393fae1a9427c883fcb869f4ff525f959479e1e238f010efc18",
+      "sample_pages": [
+        {
+          "page": 1,
+          "text_chars": 34,
+          "images": 1
+        },
+        {
+          "page": 21,
+          "text_chars": 650,
+          "images": 0
+        },
+        {
+          "page": 357,
+          "text_chars": 191,
+          "images": 0
+        },
+        {
+          "page": 713,
+          "text_chars": 1657,
+          "images": 0
+        }
+      ]
+    },
+    {
+      "series": "建国以来毛泽东文稿",
+      "file": "建国以来毛泽东文稿\\建国以来毛泽东文稿 第03册.pdf",
+      "source_archive": "http://www.mzdbl.cn/maoxuan/%E5%BB%BA%E5%9B%BD%E4%BB%A5%E6%9D%A5%E6%AF%9B%E6%B3%BD%E4%B8%9C%E6%96%87%E7%A8%BF1-13.rar",
+      "archive_member": "建国以来毛泽东文稿 [第三册].pdf",
+      "member_crc32": "6d801883",
+      "downloaded_at": "2026-10-24T21:52:53+08:00",
+      "bytes": 13715962,
+      "pages": 734,
+      "sha256": "f63d2a5240812a453d6d2b41326e64a2b884f9d6a793f7e1bef22f186dfcce47",
+      "sample_pages": [
+        {
+          "page": 1,
+          "text_chars": 34,
+          "images": 1
+        },
+        {
+          "page": 21,
+          "text_chars": 1451,
+          "images": 0
+        },
+        {
+          "page": 368,
+          "text_chars": 141,
+          "images": 0
+        },
+        {
+          "page": 734,
+          "text_chars": 1552,
+          "images": 0
+        }
+      ]
+    },
+    {
+      "series": "建国以来毛泽东文稿",
+      "file": "建国以来毛泽东文稿\\建国以来毛泽东文稿 第04册.pdf",
+      "source_archive": "http://www.mzdbl.cn/maoxuan/%E5%BB%BA%E5%9B%BD%E4%BB%A5%E6%9D%A5%E6%AF%9B%E6%B3%BD%E4%B8%9C%E6%96%87%E7%A8%BF1-13.rar",
+      "archive_member": "建国以来毛泽东文稿 [第四册].pdf",
+      "member_crc32": "9a80d789",
+      "downloaded_at": "2026-10-24T21:54:55+08:00",
+      "bytes": 12110705,
+      "pages": 678,
+      "sha256": "19a0d7863044e823ad6eff92bd52f5ff24542ec693dbdc9876990834cbff7a8d",
+      "sample_pages": [
+        {
+          "page": 1,
+          "text_chars": 34,
+          "images": 1
+        },
+        {
+          "page": 21,
+          "text_chars": 687,
+          "images": 0
+        },
+        {
+          "page": 340,
+          "text_chars": 1314,
+          "images": 0
+        },
+        {
+          "page": 678,
+          "text_chars": 347,
+          "images": 0
+        }
+      ]
+    },
+    {
+      "series": "建国以来毛泽东文稿",
+      "file": "建国以来毛泽东文稿\\建国以来毛泽东文稿 第05册.pdf",
+      "source_archive": "http://www.mzdbl.cn/maoxuan/%E5%BB%BA%E5%9B%BD%E4%BB%A5%E6%9D%A5%E6%AF%9B%E6%B3%BD%E4%B8%9C%E6%96%87%E7%A8%BF1-13.rar",
+      "archive_member": "建国以来毛泽东文稿 [第五册].pdf",
+      "member_crc32": "b44249cd",
+      "downloaded_at": "2026-10-24T21:55:55+08:00",
+      "bytes": 10235134,
+      "pages": 605,
+      "sha256": "05f6652538596b5faaf0679590540047997d04aa5847deb392140b4c9c96a7cb",
+      "sample_pages": [
+        {
+          "page": 1,
+          "text_chars": 34,
+          "images": 1
+        },
+        {
+          "page": 21,
+          "text_chars": 1503,
+          "images": 0
+        },
+        {
+          "page": 303,
+          "text_chars": 255,
+          "images": 0
+        },
+        {
+          "page": 605,
+          "text_chars": 434,
+          "images": 0
+        }
+      ]
+    },
+    {
+      "series": "建国以来毛泽东文稿",
+      "file": "建国以来毛泽东文稿\\建国以来毛泽东文稿 第06册.pdf",
+      "source_archive": "http://www.mzdbl.cn/maoxuan/%E5%BB%BA%E5%9B%BD%E4%BB%A5%E6%9D%A5%E6%AF%9B%E6%B3%BD%E4%B8%9C%E6%96%87%E7%A8%BF1-13.rar",
+      "archive_member": "建国以来毛泽东文稿 [第六册].pdf",
+      "member_crc32": "3cbcd442",
+      "downloaded_at": "2026-10-24T21:50:52+08:00",
+      "bytes": 13590041,
+      "pages": 702,
+      "sha256": "694f316f70707c1b005390285a70f3847ab84a7e583626b46b965d20eb7556fc",
+      "sample_pages": [
+        {
+          "page": 1,
+          "text_chars": 34,
+          "images": 1
+        },
+        {
+          "page": 21,
+          "text_chars": 638,
+          "images": 0
+        },
+        {
+          "page": 352,
+          "text_chars": 1505,
+          "images": 0
+        },
+        {
+          "page": 702,
+          "text_chars": 550,
+          "images": 0
+        }
+      ]
+    },
+    {
+      "series": "建国以来毛泽东文稿",
+      "file": "建国以来毛泽东文稿\\建国以来毛泽东文稿 第07册.pdf",
+      "source_archive": "http://www.mzdbl.cn/maoxuan/%E5%BB%BA%E5%9B%BD%E4%BB%A5%E6%9D%A5%E6%AF%9B%E6%B3%BD%E4%B8%9C%E6%96%87%E7%A8%BF1-13.rar",
+      "archive_member": "建国以来毛泽东文稿 [第七册].pdf",
+      "member_crc32": "bf3515e4",
+      "downloaded_at": "2026-10-24T21:51:38+08:00",
+      "bytes": 12699456,
+      "pages": 702,
+      "sha256": "229026f9b6d8f3bc4e5492130b3eef593c427c40106a984d53de23a62e65dcec",
+      "sample_pages": [
+        {
+          "page": 1,
+          "text_chars": 34,
+          "images": 1
+        },
+        {
+          "page": 21,
+          "text_chars": 562,
+          "images": 0
+        },
+        {
+          "page": 352,
+          "text_chars": 1088,
+          "images": 0
+        },
+        {
+          "page": 702,
+          "text_chars": 645,
+          "images": 0
+        }
+      ]
+    },
+    {
+      "series": "建国以来毛泽东文稿",
+      "file": "建国以来毛泽东文稿\\建国以来毛泽东文稿 第08册.pdf",
+      "source_archive": "http://www.mzdbl.cn/maoxuan/%E5%BB%BA%E5%9B%BD%E4%BB%A5%E6%9D%A5%E6%AF%9B%E6%B3%BD%E4%B8%9C%E6%96%87%E7%A8%BF1-13.rar",
+      "archive_member": "建国以来毛泽东文稿 [第八册].pdf",
+      "member_crc32": "baa2602a",
+      "downloaded_at": "2026-10-24T21:50:05+08:00",
+      "bytes": 11397137,
+      "pages": 671,
+      "sha256": "bc1f91e36bc20f365c1b84d666e60c2d38764e92478168a71f69f3cb3ced349e",
+      "sample_pages": [
+        {
+          "page": 1,
+          "text_chars": 34,
+          "images": 1
+        },
+        {
+          "page": 21,
+          "text_chars": 620,
+          "images": 0
+        },
+        {
+          "page": 336,
+          "text_chars": 2079,
+          "images": 0
+        },
+        {
+          "page": 671,
+          "text_chars": 865,
+          "images": 0
+        }
+      ]
+    },
+    {
+      "series": "建国以来毛泽东文稿",
+      "file": "建国以来毛泽东文稿\\建国以来毛泽东文稿 第09册.pdf",
+      "source_archive": "http://www.mzdbl.cn/maoxuan/%E5%BB%BA%E5%9B%BD%E4%BB%A5%E6%9D%A5%E6%AF%9B%E6%B3%BD%E4%B8%9C%E6%96%87%E7%A8%BF1-13.rar",
+      "archive_member": "建国以来毛泽东文稿 [第九册].pdf",
+      "member_crc32": "b111e580",
+      "downloaded_at": "2026-10-24T21:50:52+08:00",
+      "bytes": 12946023,
+      "pages": 651,
+      "sha256": "e42980872eca21b2abecb21d52a31c6032b62dbe08392ad67aed4e03933c1f5e",
+      "sample_pages": [
+        {
+          "page": 1,
+          "text_chars": 34,
+          "images": 1
+        },
+        {
+          "page": 21,
+          "text_chars": 1532,
+          "images": 0
+        },
+        {
+          "page": 326,
+          "text_chars": 256,
+          "images": 0
+        },
+        {
+          "page": 651,
+          "text_chars": 132,
+          "images": 0
+        }
+      ]
+    },
+    {
+      "series": "建国以来毛泽东文稿",
+      "file": "建国以来毛泽东文稿\\建国以来毛泽东文稿 第10册.pdf",
+      "source_archive": "http://www.mzdbl.cn/maoxuan/%E5%BB%BA%E5%9B%BD%E4%BB%A5%E6%9D%A5%E6%AF%9B%E6%B3%BD%E4%B8%9C%E6%96%87%E7%A8%BF1-13.rar",
+      "archive_member": "建国以来毛泽东文稿 [第十册].pdf",
+      "member_crc32": "f458d1c9",
+      "downloaded_at": "2026-10-24T21:53:09+08:00",
+      "bytes": 8207390,
+      "pages": 494,
+      "sha256": "5ae95b8e52f962c2b8c3b4b8b34ddccb837a03f61ec3abe13a24b8e11c47a1b1",
+      "sample_pages": [
+        {
+          "page": 1,
+          "text_chars": 34,
+          "images": 1
+        },
+        {
+          "page": 21,
+          "text_chars": 1240,
+          "images": 0
+        },
+        {
+          "page": 248,
+          "text_chars": 412,
+          "images": 0
+        },
+        {
+          "page": 494,
+          "text_chars": 968,
+          "images": 0
+        }
+      ]
+    },
+    {
+      "series": "建国以来毛泽东文稿",
+      "file": "建国以来毛泽东文稿\\建国以来毛泽东文稿 第11册.pdf",
+      "source_archive": "http://www.mzdbl.cn/maoxuan/%E5%BB%BA%E5%9B%BD%E4%BB%A5%E6%9D%A5%E6%AF%9B%E6%B3%BD%E4%B8%9C%E6%96%87%E7%A8%BF1-13.rar",
+      "archive_member": "建国以来毛泽东文稿 [第十一册].pdf",
+      "member_crc32": "4bea3249",
+      "downloaded_at": "2026-10-24T21:53:39+08:00",
+      "bytes": 10012526,
+      "pages": 525,
+      "sha256": "b5c194398b686285c02a1a1f05154c5001fb1624e27a56e49ae8c1608f901192",
+      "sample_pages": [
+        {
+          "page": 1,
+          "text_chars": 37,
+          "images": 1
+        },
+        {
+          "page": 21,
+          "text_chars": 1467,
+          "images": 0
+        },
+        {
+          "page": 263,
+          "text_chars": 1811,
+          "images": 0
+        },
+        {
+          "page": 525,
+          "text_chars": 771,
+          "images": 0
+        }
+      ]
+    },
+    {
+      "series": "建国以来毛泽东文稿",
+      "file": "建国以来毛泽东文稿\\建国以来毛泽东文稿 第12册.pdf",
+      "source_archive": "http://www.mzdbl.cn/maoxuan/%E5%BB%BA%E5%9B%BD%E4%BB%A5%E6%9D%A5%E6%AF%9B%E6%B3%BD%E4%B8%9C%E6%96%87%E7%A8%BF1-13.rar",
+      "archive_member": "建国以来毛泽东文稿[第十二册].pdf",
+      "member_crc32": "3bdbbb68",
+      "downloaded_at": "2026-10-24T21:59:45+08:00",
+      "bytes": 9972227,
+      "pages": 650,
+      "sha256": "e240b91ae43f94c62098ea37afac2e62a8c7059c568d2c4ea15d29caaa6394f0",
+      "sample_pages": [
+        {
+          "page": 1,
+          "text_chars": 0,
+          "images": 1
+        },
+        {
+          "page": 21,
+          "text_chars": 0,
+          "images": 1
+        },
+        {
+          "page": 326,
+          "text_chars": 0,
+          "images": 1
+        },
+        {
+          "page": 650,
+          "text_chars": 0,
+          "images": 1
+        }
+      ]
+    },
+    {
+      "series": "建国以来毛泽东文稿",
+      "file": "建国以来毛泽东文稿\\建国以来毛泽东文稿 第13册.pdf",
+      "source_archive": "http://www.mzdbl.cn/maoxuan/%E5%BB%BA%E5%9B%BD%E4%BB%A5%E6%9D%A5%E6%AF%9B%E6%B3%BD%E4%B8%9C%E6%96%87%E7%A8%BF1-13.rar",
+      "archive_member": "建国以来毛泽东文稿[第十三册].pdf",
+      "member_crc32": "8c827d22",
+      "downloaded_at": "2026-10-24T22:03:16+08:00",
+      "bytes": 10126028,
+      "pages": 569,
+      "sha256": "81e8d656fde40d806e8d75d9159e25a49560228e862db656fe9e9e7854a8df43",
+      "sample_pages": [
+        {
+          "page": 1,
+          "text_chars": 0,
+          "images": 1
+        },
+        {
+          "page": 21,
+          "text_chars": 0,
+          "images": 1
+        },
+        {
+          "page": 285,
+          "text_chars": 0,
+          "images": 1
+        },
+        {
+          "page": 569,
+          "text_chars": 0,
+          "images": 1
+        }
+      ]
+    },
+    {
+      "series": "毛泽东年谱",
+      "file": "毛泽东年谱\\毛泽东年谱 1893-1949（上）.pdf",
+      "source_url": "http://www.mzdbl.cn/gushi/book/%E6%AF%9B%E6%B3%BD%E4%B8%9C%E5%B9%B4%E8%B0%B1%201893-1949(%E4%B8%8A).pdf",
+      "source_index": "http://www.mzdbl.cn/maoxuan/index.html",
+      "downloaded_at": "2026-10-24T21:42:18+08:00",
+      "bytes": 3245715,
+      "pages": 756,
+      "sha256": "3a97fdf2bca7377444492e149777a0666c640812aa5605e80cb913b9b17393b7",
+      "sample_pages": [
+        {
+          "page": 1,
+          "text_chars": 22,
+          "images": 1
+        },
+        {
+          "page": 21,
+          "text_chars": 1246,
+          "images": 0
+        },
+        {
+          "page": 379,
+          "text_chars": 1936,
+          "images": 0
+        },
+        {
+          "page": 756,
+          "text_chars": 379,
+          "images": 0
+        }
+      ]
+    },
+    {
+      "series": "毛泽东年谱",
+      "file": "毛泽东年谱\\毛泽东年谱 1893-1949（下）.pdf",
+      "source_url": "http://www.mzdbl.cn/gushi/book/%E6%AF%9B%E6%B3%BD%E4%B8%9C%E5%B9%B4%E8%B0%B1%201893-1949(%E4%B8%8B).pdf",
+      "source_index": "http://www.mzdbl.cn/maoxuan/index.html",
+      "downloaded_at": "2026-10-24T21:42:18+08:00",
+      "resolved_url": "http://59.46.86.120:9002/gushi/book/%E6%AF%9B%E6%B3%BD%E4%B8%9C%E5%B9%B4%E8%B0%B1%201893-1949(%E4%B8%8B).pdf",
+      "bytes": 2576272,
+      "pages": 662,
+      "sha256": "b1d0ef677e0b0d6ba58fae21a7bedfc425e2d824894602ef611d446d0521adbe",
+      "sample_pages": [
+        {
+          "page": 1,
+          "text_chars": 21,
+          "images": 1
+        },
+        {
+          "page": 21,
+          "text_chars": 1750,
+          "images": 0
+        },
+        {
+          "page": 332,
+          "text_chars": 1739,
+          "images": 0
+        },
+        {
+          "page": 662,
+          "text_chars": 33,
+          "images": 1
+        }
+      ]
+    },
+    {
+      "series": "毛泽东年谱",
+      "file": "毛泽东年谱\\毛泽东年谱 1893-1949（中）.pdf",
+      "source_url": "http://www.mzdbl.cn/gushi/book/%E6%AF%9B%E6%B3%BD%E4%B8%9C%E5%B9%B4%E8%B0%B1%201893-1949(%E4%B8%AD).pdf",
+      "source_index": "http://www.mzdbl.cn/maoxuan/index.html",
+      "downloaded_at": "2026-10-24T21:42:18+08:00",
+      "resolved_url": "http://59.46.86.120:9002/gushi/book/%E6%AF%9B%E6%B3%BD%E4%B8%9C%E5%B9%B4%E8%B0%B1%201893-1949(%E4%B8%AD).pdf",
+      "bytes": 2665749,
+      "pages": 702,
+      "sha256": "6b0dfb8fcb7ffef88208d236006e57e3e8de3a913150df3486177064e7be0202",
+      "sample_pages": [
+        {
+          "page": 1,
+          "text_chars": 22,
+          "images": 1
+        },
+        {
+          "page": 21,
+          "text_chars": 1830,
+          "images": 0
+        },
+        {
+          "page": 352,
+          "text_chars": 1890,
+          "images": 0
+        },
+        {
+          "page": 702,
+          "text_chars": 33,
+          "images": 1
+        }
+      ]
+    },
+    {
+      "series": "毛泽东年谱",
+      "file": "毛泽东年谱\\毛泽东年谱 1949-1976 第01卷.pdf",
+      "source_url": "http://www.mzdbl.cn/gushi/book/%E6%AF%9B%E6%B3%BD%E4%B8%9C%E5%B9%B4%E8%B0%B1%201949-1976%E7%AC%AC1%E5%8D%B7.pdf",
+      "source_index": "http://www.mzdbl.cn/maoxuan/index.html",
+      "downloaded_at": "2026-10-24T21:42:21+08:00",
+      "resolved_url": "http://59.46.86.120:9002/gushi/book/%E6%AF%9B%E6%B3%BD%E4%B8%9C%E5%B9%B4%E8%B0%B1%201949-1976%E7%AC%AC1%E5%8D%B7.pdf",
+      "bytes": 2415241,
+      "pages": 658,
+      "sha256": "da21818db0cad338958c0935552144c418af905b5c72bfd019fba162420b0eb5",
+      "sample_pages": [
+        {
+          "page": 1,
+          "text_chars": 0,
+          "images": 1
+        },
+        {
+          "page": 21,
+          "text_chars": 850,
+          "images": 0
+        },
+        {
+          "page": 330,
+          "text_chars": 795,
+          "images": 0
+        },
+        {
+          "page": 658,
+          "text_chars": 42,
+          "images": 1
+        }
+      ]
+    },
+    {
+      "series": "毛泽东年谱",
+      "file": "毛泽东年谱\\毛泽东年谱 1949-1976 第02卷.pdf",
+      "source_url": "http://www.mzdbl.cn/gushi/book/%E6%AF%9B%E6%B3%BD%E4%B8%9C%E5%B9%B4%E8%B0%B1%201949-1976%E7%AC%AC2%E5%8D%B7.pdf",
+      "source_index": "http://www.mzdbl.cn/maoxuan/index.html",
+      "downloaded_at": "2026-10-24T21:44:06+08:00",
+      "resolved_url": "http://59.46.86.120:9002/gushi/book/%E6%AF%9B%E6%B3%BD%E4%B8%9C%E5%B9%B4%E8%B0%B1%201949-1976%E7%AC%AC2%E5%8D%B7.pdf",
+      "bytes": 2463426,
+      "pages": 651,
+      "sha256": "c90577316eab137995df7f88badbc23fcdf71f5624c639aa6cbef7aaba24268b",
+      "sample_pages": [
+        {
+          "page": 1,
+          "text_chars": 0,
+          "images": 1
+        },
+        {
+          "page": 21,
+          "text_chars": 732,
+          "images": 0
+        },
+        {
+          "page": 326,
+          "text_chars": 663,
+          "images": 0
+        },
+        {
+          "page": 651,
+          "text_chars": 42,
+          "images": 1
+        }
+      ]
+    },
+    {
+      "series": "毛泽东年谱",
+      "file": "毛泽东年谱\\毛泽东年谱 1949-1976 第03卷.pdf",
+      "source_url": "http://www.mzdbl.cn/gushi/book/%E6%AF%9B%E6%B3%BD%E4%B8%9C%E5%B9%B4%E8%B0%B1%201949-1976%E7%AC%AC3%E5%8D%B7.pdf",
+      "source_index": "http://www.mzdbl.cn/maoxuan/index.html",
+      "downloaded_at": "2026-10-24T21:46:35+08:00",
+      "resolved_url": "http://59.46.86.120:9002/gushi/book/%E6%AF%9B%E6%B3%BD%E4%B8%9C%E5%B9%B4%E8%B0%B1%201949-1976%E7%AC%AC3%E5%8D%B7.pdf",
+      "bytes": 2509784,
+      "pages": 666,
+      "sha256": "3f25cb66c9682472e28f871a6f3c1a2eefde9159912ba7aedb43dd1b28590f2e",
+      "sample_pages": [
+        {
+          "page": 1,
+          "text_chars": 0,
+          "images": 1
+        },
+        {
+          "page": 21,
+          "text_chars": 856,
+          "images": 0
+        },
+        {
+          "page": 334,
+          "text_chars": 757,
+          "images": 0
+        },
+        {
+          "page": 666,
+          "text_chars": 42,
+          "images": 1
+        }
+      ]
+    },
+    {
+      "series": "毛泽东年谱",
+      "file": "毛泽东年谱\\毛泽东年谱 1949-1976 第04卷.pdf",
+      "source_url": "http://www.mzdbl.cn/gushi/book/%E6%AF%9B%E6%B3%BD%E4%B8%9C%E5%B9%B4%E8%B0%B1%201949-1976%E7%AC%AC4%E5%8D%B7.pdf",
+      "source_index": "http://www.mzdbl.cn/maoxuan/index.html",
+      "downloaded_at": "2026-10-24T21:49:11+08:00",
+      "resolved_url": "http://59.46.86.120:9002/gushi/book/%E6%AF%9B%E6%B3%BD%E4%B8%9C%E5%B9%B4%E8%B0%B1%201949-1976%E7%AC%AC4%E5%8D%B7.pdf",
+      "bytes": 2448348,
+      "pages": 617,
+      "sha256": "fb5b0c7a1aaf79592b9bbe8d615dfa0708c4f53af8bf07915e7a74d91d3da8da",
+      "sample_pages": [
+        {
+          "page": 1,
+          "text_chars": 0,
+          "images": 1
+        },
+        {
+          "page": 21,
+          "text_chars": 770,
+          "images": 0
+        },
+        {
+          "page": 309,
+          "text_chars": 838,
+          "images": 0
+        },
+        {
+          "page": 617,
+          "text_chars": 42,
+          "images": 1
+        }
+      ]
+    },
+    {
+      "series": "毛泽东年谱",
+      "file": "毛泽东年谱\\毛泽东年谱 1949-1976 第05卷.pdf",
+      "source_url": "http://www.mzdbl.cn/gushi/book/%E6%AF%9B%E6%B3%BD%E4%B8%9C%E5%B9%B4%E8%B0%B1%201949-1976%E7%AC%AC5%E5%8D%B7.pdf",
+      "source_index": "http://www.mzdbl.cn/maoxuan/index.html",
+      "downloaded_at": "2026-10-24T21:51:10+08:00",
+      "resolved_url": "http://59.46.86.120:9002/gushi/book/%E6%AF%9B%E6%B3%BD%E4%B8%9C%E5%B9%B4%E8%B0%B1%201949-1976%E7%AC%AC5%E5%8D%B7.pdf",
+      "bytes": 2513572,
+      "pages": 640,
+      "sha256": "4ae5ae68cf372b094b153f74cd667f5e4c47f1178c4cf0344ca613bb3b65516d",
+      "sample_pages": [
+        {
+          "page": 1,
+          "text_chars": 0,
+          "images": 1
+        },
+        {
+          "page": 21,
+          "text_chars": 830,
+          "images": 0
+        },
+        {
+          "page": 321,
+          "text_chars": 819,
+          "images": 0
+        },
+        {
+          "page": 640,
+          "text_chars": 42,
+          "images": 1
+        }
+      ]
+    },
+    {
+      "series": "毛泽东年谱",
+      "file": "毛泽东年谱\\毛泽东年谱 1949-1976 第06卷.pdf",
+      "source_url": "http://www.mzdbl.cn/gushi/book/%E6%AF%9B%E6%B3%BD%E4%B8%9C%E5%B9%B4%E8%B0%B1%201949-1976%E7%AC%AC6%E5%8D%B7.pdf",
+      "source_index": "http://www.mzdbl.cn/maoxuan/index.html",
+      "downloaded_at": "2026-10-24T21:54:38+08:00",
+      "resolved_url": "http://59.46.86.120:9002/gushi/book/%E6%AF%9B%E6%B3%BD%E4%B8%9C%E5%B9%B4%E8%B0%B1%201949-1976%E7%AC%AC6%E5%8D%B7.pdf",
+      "bytes": 2309979,
+      "pages": 664,
+      "sha256": "5f306e74f336fe1e5d36e0fef03540470660d126d57f04771fb9b04afe152631",
+      "sample_pages": [
+        {
+          "page": 1,
+          "text_chars": 0,
+          "images": 1
+        },
+        {
+          "page": 21,
+          "text_chars": 864,
+          "images": 0
+        },
+        {
+          "page": 333,
+          "text_chars": 775,
+          "images": 0
+        },
+        {
+          "page": 664,
+          "text_chars": 42,
+          "images": 1
+        }
+      ]
+    },
+    {
+      "series": "毛泽东选集",
+      "file": "毛泽东选集\\毛泽东选集 第01卷.pdf",
+      "source_url": "http://www.mzdbl.cn/maoxuan/%E6%AF%9B%E6%B3%BD%E4%B8%9C%E9%80%89%E9%9B%861.pdf",
+      "source_index": "http://www.mzdbl.cn/maoxuan/index.html",
+      "downloaded_at": "2026-10-24T21:42:18+08:00",
+      "bytes": 1793579,
+      "pages": 322,
+      "sha256": "04e3f512506d78aa1daf6ba69165c564dc497a45a79549dafbc92b06aecc069e",
+      "sample_pages": [
+        {
+          "page": 1,
+          "text_chars": 0,
+          "images": 1
+        },
+        {
+          "page": 21,
+          "text_chars": 567,
+          "images": 2
+        },
+        {
+          "page": 162,
+          "text_chars": 1009,
+          "images": 1
+        },
+        {
+          "page": 322,
+          "text_chars": 109,
+          "images": 1
+        }
+      ]
+    },
+    {
+      "series": "毛泽东选集",
+      "file": "毛泽东选集\\毛泽东选集 第02卷.pdf",
+      "source_url": "http://www.mzdbl.cn/maoxuan/%E6%AF%9B%E6%B3%BD%E4%B8%9C%E9%80%89%E9%9B%862.pdf",
+      "source_index": "http://www.mzdbl.cn/maoxuan/index.html",
+      "downloaded_at": "2026-10-24T21:42:18+08:00",
+      "bytes": 2032401,
+      "pages": 442,
+      "sha256": "f793b066a2e6f2deba1748e0bd025abe61b111a0e41b4e55b6b07382e70c90b0",
+      "sample_pages": [
+        {
+          "page": 1,
+          "text_chars": 0,
+          "images": 1
+        },
+        {
+          "page": 21,
+          "text_chars": 490,
+          "images": 2
+        },
+        {
+          "page": 222,
+          "text_chars": 525,
+          "images": 2
+        },
+        {
+          "page": 442,
+          "text_chars": 64,
+          "images": 1
+        }
+      ]
+    },
+    {
+      "series": "毛泽东选集",
+      "file": "毛泽东选集\\毛泽东选集 第03卷.pdf",
+      "source_url": "http://www.mzdbl.cn/maoxuan/%E6%AF%9B%E6%B3%BD%E4%B8%9C%E9%80%89%E9%9B%863.pdf",
+      "source_index": "http://www.mzdbl.cn/maoxuan/index.html",
+      "downloaded_at": "2026-10-24T21:42:18+08:00",
+      "bytes": 1617312,
+      "pages": 330,
+      "sha256": "9d98781223e5db727bfe1dad7d6a7a45f90b620f194a6408fff164c3787077cd",
+      "sample_pages": [
+        {
+          "page": 1,
+          "text_chars": 0,
+          "images": 1
+        },
+        {
+          "page": 21,
+          "text_chars": 666,
+          "images": 1
+        },
+        {
+          "page": 166,
+          "text_chars": 994,
+          "images": 1
+        },
+        {
+          "page": 330,
+          "text_chars": 104,
+          "images": 1
+        }
+      ]
+    },
+    {
+      "series": "毛泽东选集",
+      "file": "毛泽东选集\\毛泽东选集 第04卷.pdf",
+      "source_url": "http://www.mzdbl.cn/maoxuan/%E6%AF%9B%E6%B3%BD%E4%B8%9C%E9%80%89%E9%9B%864.pdf",
+      "source_index": "http://www.mzdbl.cn/maoxuan/index.html",
+      "downloaded_at": "2026-10-24T21:42:18+08:00",
+      "bytes": 2603336,
+      "pages": 396,
+      "sha256": "6d02e641aaa0f72920a3a3ef28bb48fa516c948749254d69609199e7d6cce660",
+      "sample_pages": [
+        {
+          "page": 1,
+          "text_chars": 0,
+          "images": 1
+        },
+        {
+          "page": 21,
+          "text_chars": 720,
+          "images": 1
+        },
+        {
+          "page": 199,
+          "text_chars": 713,
+          "images": 1
+        },
+        {
+          "page": 396,
+          "text_chars": 99,
+          "images": 1
+        }
+      ]
+    },
+    {
+      "series": "毛泽东选集",
+      "file": "毛泽东选集\\毛泽东选集 第05卷.pdf",
+      "source_url": "http://www.mzdbl.cn/maoxuan/%E6%AF%9B%E6%B3%BD%E4%B8%9C%E9%80%89%E9%9B%865.pdf",
+      "source_index": "http://www.mzdbl.cn/maoxuan/index.html",
+      "downloaded_at": "2026-10-24T21:42:18+08:00",
+      "bytes": 3935506,
+      "pages": 514,
+      "sha256": "16cf371d663c0bef409dae145bd069aecef21760f6051ca39a16dba4188c5c0d",
+      "sample_pages": [
+        {
+          "page": 1,
+          "text_chars": 0,
+          "images": 1
+        },
+        {
+          "page": 21,
+          "text_chars": 454,
+          "images": 1
+        },
+        {
+          "page": 258,
+          "text_chars": 505,
+          "images": 1
+        },
+        {
+          "page": 514,
+          "text_chars": 101,
+          "images": 4
+        }
+      ]
+    }
+  ]
+}

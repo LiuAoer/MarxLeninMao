@@ -1,0 +1,496 @@
+{
+  "verified_at": "2026-10-24T22:16:34+08:00",
+  "source_index": "http://www.mzdbl.cn/maoxuan/index.html",
+  "documents": 27,
+  "pages": 16541,
+  "methods": {
+    "ocr": 1247,
+    "text": 15294
+  },
+  "files": [
+    {
+      "file": "建国以来毛泽东文稿\\建国以来毛泽东文稿 第01册.pdf",
+      "series": "建国以来毛泽东文稿",
+      "id": "7d766c6eae5070244585280e",
+      "pages": 827,
+      "methods": {
+        "ocr": 2,
+        "text": 825
+      },
+      "bytes": 11720938,
+      "sha256": "3b57bec20dabe65cf0faf8b94e80ce521a59582ab39aa764c9b5c8e0de2380ef",
+      "verified_search": {
+        "keyword": "年五月二十四",
+        "hits": 6,
+        "page": 21
+      },
+      "reader_url": "http://127.0.0.1:8765/?doc=7d766c6eae5070244585280e&page=21"
+    },
+    {
+      "file": "建国以来毛泽东文稿\\建国以来毛泽东文稿 第02册.pdf",
+      "series": "建国以来毛泽东文稿",
+      "id": "21b17ebefeebe7cd0c0e014f",
+      "pages": 713,
+      "methods": {
+        "ocr": 1,
+        "text": 712
+      },
+      "bytes": 13039232,
+      "sha256": "c67f31a47842a393fae1a9427c883fcb869f4ff525f959479e1e238f010efc18",
+      "verified_search": {
+        "keyword": "关于同意目前",
+        "hits": 2,
+        "page": 18
+      },
+      "reader_url": "http://127.0.0.1:8765/?doc=21b17ebefeebe7cd0c0e014f&page=18"
+    },
+    {
+      "file": "建国以来毛泽东文稿\\建国以来毛泽东文稿 第03册.pdf",
+      "series": "建国以来毛泽东文稿",
+      "id": "f2689d2723154227fa4e7390",
+      "pages": 734,
+      "methods": {
+        "ocr": 1,
+        "text": 733
+      },
+      "bytes": 13715962,
+      "sha256": "f63d2a5240812a453d6d2b41326e64a2b884f9d6a793f7e1bef22f186dfcce47",
+      "verified_search": {
+        "keyword": "预定十日前做",
+        "hits": 1,
+        "page": 368
+      },
+      "reader_url": "http://127.0.0.1:8765/?doc=f2689d2723154227fa4e7390&page=368"
+    },
+    {
+      "file": "建国以来毛泽东文稿\\建国以来毛泽东文稿 第04册.pdf",
+      "series": "建国以来毛泽东文稿",
+      "id": "eee6097f3cb72b0841200246",
+      "pages": 678,
+      "methods": {
+        "ocr": 1,
+        "text": 677
+      },
+      "bytes": 12110705,
+      "sha256": "19a0d7863044e823ad6eff92bd52f5ff24542ec693dbdc9876990834cbff7a8d",
+      "verified_search": {
+        "keyword": "给军事工程学",
+        "hits": 2,
+        "page": 16
+      },
+      "reader_url": "http://127.0.0.1:8765/?doc=eee6097f3cb72b0841200246&page=16"
+    },
+    {
+      "file": "建国以来毛泽东文稿\\建国以来毛泽东文稿 第05册.pdf",
+      "series": "建国以来毛泽东文稿",
+      "id": "364638a0e2e7f1ed422fe7f6",
+      "pages": 605,
+      "methods": {
+        "ocr": 1,
+        "text": 604
+      },
+      "bytes": 10235134,
+      "sha256": "05f6652538596b5faaf0679590540047997d04aa5847deb392140b4c9c96a7cb",
+      "verified_search": {
+        "keyword": "关于每年有计",
+        "hits": 2,
+        "page": 13
+      },
+      "reader_url": "http://127.0.0.1:8765/?doc=364638a0e2e7f1ed422fe7f6&page=13"
+    },
+    {
+      "file": "建国以来毛泽东文稿\\建国以来毛泽东文稿 第06册.pdf",
+      "series": "建国以来毛泽东文稿",
+      "id": "309a38d3a55d5642d84f838d",
+      "pages": 702,
+      "methods": {
+        "ocr": 1,
+        "text": 701
+      },
+      "bytes": 13590041,
+      "sha256": "694f316f70707c1b005390285a70f3847ab84a7e583626b46b965d20eb7556fc",
+      "verified_search": {
+        "keyword": "平衡就被矛盾",
+        "hits": 1,
+        "page": 352
+      },
+      "reader_url": "http://127.0.0.1:8765/?doc=309a38d3a55d5642d84f838d&page=352"
+    },
+    {
+      "file": "建国以来毛泽东文稿\\建国以来毛泽东文稿 第07册.pdf",
+      "series": "建国以来毛泽东文稿",
+      "id": "9aeb7e065c371713f994c95f",
+      "pages": 702,
+      "methods": {
+        "ocr": 1,
+        "text": 701
+      },
+      "bytes": 12699456,
+      "sha256": "229026f9b6d8f3bc4e5492130b3eef593c427c40106a984d53de23a62e65dcec",
+      "verified_search": {
+        "keyword": "关于把握打金",
+        "hits": 2,
+        "page": 14
+      },
+      "reader_url": "http://127.0.0.1:8765/?doc=9aeb7e065c371713f994c95f&page=14"
+    },
+    {
+      "file": "建国以来毛泽东文稿\\建国以来毛泽东文稿 第08册.pdf",
+      "series": "建国以来毛泽东文稿",
+      "id": "e846d842ed2d7f0b12b3c2e7",
+      "pages": 671,
+      "methods": {
+        "ocr": 1,
+        "text": 670
+      },
+      "bytes": 11397137,
+      "sha256": "bc1f91e36bc20f365c1b84d666e60c2d38764e92478168a71f69f3cb3ced349e",
+      "verified_search": {
+        "keyword": "自留地和充分",
+        "hits": 1,
+        "page": 336
+      },
+      "reader_url": "http://127.0.0.1:8765/?doc=e846d842ed2d7f0b12b3c2e7&page=336"
+    },
+    {
+      "file": "建国以来毛泽东文稿\\建国以来毛泽东文稿 第09册.pdf",
+      "series": "建国以来毛泽东文稿",
+      "id": "77cc95b25cbee65324e44984",
+      "pages": 651,
+      "methods": {
+        "ocr": 1,
+        "text": 650
+      },
+      "bytes": 12946023,
+      "sha256": "e42980872eca21b2abecb21d52a31c6032b62dbe08392ad67aed4e03933c1f5e",
+      "verified_search": {
+        "keyword": "感谢几内亚总",
+        "hits": 2,
+        "page": 14
+      },
+      "reader_url": "http://127.0.0.1:8765/?doc=77cc95b25cbee65324e44984&page=14"
+    },
+    {
+      "file": "建国以来毛泽东文稿\\建国以来毛泽东文稿 第10册.pdf",
+      "series": "建国以来毛泽东文稿",
+      "id": "eec25f6d2e3b2804e2ebb6e3",
+      "pages": 494,
+      "methods": {
+        "ocr": 1,
+        "text": 493
+      },
+      "bytes": 8207390,
+      "sha256": "5ae95b8e52f962c2b8c3b4b8b34ddccb837a03f61ec3abe13a24b8e11c47a1b1",
+      "verified_search": {
+        "keyword": "毛泽东等祝贺",
+        "hits": 50,
+        "page": 4
+      },
+      "reader_url": "http://127.0.0.1:8765/?doc=eec25f6d2e3b2804e2ebb6e3&page=4"
+    },
+    {
+      "file": "建国以来毛泽东文稿\\建国以来毛泽东文稿 第11册.pdf",
+      "series": "建国以来毛泽东文稿",
+      "id": "3a75c7b576de99bc8b11dfcd",
+      "pages": 525,
+      "methods": {
+        "ocr": 1,
+        "text": 524
+      },
+      "bytes": 10012526,
+      "sha256": "b5c194398b686285c02a1a1f05154c5001fb1624e27a56e49ae8c1608f901192",
+      "verified_search": {
+        "keyword": "指中共湖北省",
+        "hits": 1,
+        "page": 263
+      },
+      "reader_url": "http://127.0.0.1:8765/?doc=3a75c7b576de99bc8b11dfcd&page=263"
+    },
+    {
+      "file": "建国以来毛泽东文稿\\建国以来毛泽东文稿 第12册.pdf",
+      "series": "建国以来毛泽东文稿",
+      "id": "f93016da692f73b65be0f00e",
+      "pages": 650,
+      "methods": {
+        "ocr": 650
+      },
+      "bytes": 9972227,
+      "sha256": "e240b91ae43f94c62098ea37afac2e62a8c7059c568d2c4ea15d29caaa6394f0",
+      "verified_search": {
+        "keyword": "积极恢复各级",
+        "hits": 1,
+        "page": 326
+      },
+      "reader_url": "http://127.0.0.1:8765/?doc=f93016da692f73b65be0f00e&page=326"
+    },
+    {
+      "file": "建国以来毛泽东文稿\\建国以来毛泽东文稿 第13册.pdf",
+      "series": "建国以来毛泽东文稿",
+      "id": "c53d1052030479d6c5e2d98f",
+      "pages": 569,
+      "methods": {
+        "ocr": 569
+      },
+      "bytes": 10126028,
+      "sha256": "81e8d656fde40d806e8d75d9159e25a49560228e862db656fe9e9e7854a8df43",
+      "verified_search": {
+        "keyword": "我们了解情况",
+        "hits": 1,
+        "page": 285
+      },
+      "reader_url": "http://127.0.0.1:8765/?doc=c53d1052030479d6c5e2d98f&page=285"
+    },
+    {
+      "file": "毛泽东年谱\\毛泽东年谱 1893-1949（上）.pdf",
+      "series": "毛泽东年谱",
+      "id": "3022ca209d7319941d607279",
+      "pages": 756,
+      "methods": {
+        "ocr": 1,
+        "text": 755
+      },
+      "bytes": 3245715,
+      "sha256": "3a97fdf2bca7377444492e149777a0666c640812aa5605e80cb913b9b17393b7",
+      "verified_search": {
+        "keyword": "在建宁城西门",
+        "hits": 1,
+        "page": 379
+      },
+      "reader_url": "http://127.0.0.1:8765/?doc=3022ca209d7319941d607279&page=379"
+    },
+    {
+      "file": "毛泽东年谱\\毛泽东年谱 1893-1949（下）.pdf",
+      "series": "毛泽东年谱",
+      "id": "b70a4c9992d6ef6b5d718259",
+      "pages": 662,
+      "methods": {
+        "ocr": 1,
+        "text": 661
+      },
+      "bytes": 2576272,
+      "sha256": "b1d0ef677e0b0d6ba58fae21a7bedfc425e2d824894602ef611d446d0521adbe",
+      "verified_search": {
+        "keyword": "这样能够稳定",
+        "hits": 1,
+        "page": 332
+      },
+      "reader_url": "http://127.0.0.1:8765/?doc=b70a4c9992d6ef6b5d718259&page=332"
+    },
+    {
+      "file": "毛泽东年谱\\毛泽东年谱 1893-1949（中）.pdf",
+      "series": "毛泽东年谱",
+      "id": "656f085f8cf39b314670abaa",
+      "pages": 702,
+      "methods": {
+        "ocr": 1,
+        "text": 701
+      },
+      "bytes": 2665749,
+      "sha256": "6b0dfb8fcb7ffef88208d236006e57e3e8de3a913150df3486177064e7be0202",
+      "verified_search": {
+        "keyword": "也还没有破裂",
+        "hits": 1,
+        "page": 352
+      },
+      "reader_url": "http://127.0.0.1:8765/?doc=656f085f8cf39b314670abaa&page=352"
+    },
+    {
+      "file": "毛泽东年谱\\毛泽东年谱 1949-1976 第01卷.pdf",
+      "series": "毛泽东年谱",
+      "id": "a8f2b330ba3807b5967f61da",
+      "pages": 658,
+      "methods": {
+        "ocr": 1,
+        "text": 657
+      },
+      "bytes": 2415241,
+      "sha256": "da21818db0cad338958c0935552144c418af905b5c72bfd019fba162420b0eb5",
+      "verified_search": {
+        "keyword": "月请你加以考",
+        "hits": 1,
+        "page": 330
+      },
+      "reader_url": "http://127.0.0.1:8765/?doc=a8f2b330ba3807b5967f61da&page=330"
+    },
+    {
+      "file": "毛泽东年谱\\毛泽东年谱 1949-1976 第02卷.pdf",
+      "series": "毛泽东年谱",
+      "id": "f99bd0162631430d72749274",
+      "pages": 651,
+      "methods": {
+        "ocr": 1,
+        "text": 650
+      },
+      "bytes": 2463426,
+      "sha256": "c90577316eab137995df7f88badbc23fcdf71f5624c639aa6cbef7aaba24268b",
+      "verified_search": {
+        "keyword": "在几处地方作",
+        "hits": 1,
+        "page": 326
+      },
+      "reader_url": "http://127.0.0.1:8765/?doc=f99bd0162631430d72749274&page=326"
+    },
+    {
+      "file": "毛泽东年谱\\毛泽东年谱 1949-1976 第03卷.pdf",
+      "series": "毛泽东年谱",
+      "id": "91508b930896977a3865da59",
+      "pages": 666,
+      "methods": {
+        "ocr": 1,
+        "text": 665
+      },
+      "bytes": 2509784,
+      "sha256": "3f25cb66c9682472e28f871a6f3c1a2eefde9159912ba7aedb43dd1b28590f2e",
+      "verified_search": {
+        "keyword": "月同月审阅修",
+        "hits": 1,
+        "page": 334
+      },
+      "reader_url": "http://127.0.0.1:8765/?doc=91508b930896977a3865da59&page=334"
+    },
+    {
+      "file": "毛泽东年谱\\毛泽东年谱 1949-1976 第04卷.pdf",
+      "series": "毛泽东年谱",
+      "id": "794a8fa439902cfa50815c9a",
+      "pages": 617,
+      "methods": {
+        "ocr": 1,
+        "text": 616
+      },
+      "bytes": 2448348,
+      "sha256": "fb5b0c7a1aaf79592b9bbe8d615dfa0708c4f53af8bf07915e7a74d91d3da8da",
+      "verified_search": {
+        "keyword": "日在上海文化",
+        "hits": 1,
+        "page": 309
+      },
+      "reader_url": "http://127.0.0.1:8765/?doc=794a8fa439902cfa50815c9a&page=309"
+    },
+    {
+      "file": "毛泽东年谱\\毛泽东年谱 1949-1976 第05卷.pdf",
+      "series": "毛泽东年谱",
+      "id": "a31574aa61e70e96075ed53d",
+      "pages": 640,
+      "methods": {
+        "ocr": 1,
+        "text": 639
+      },
+      "bytes": 2513572,
+      "sha256": "4ae5ae68cf372b094b153f74cd667f5e4c47f1178c4cf0344ca613bb3b65516d",
+      "verified_search": {
+        "keyword": "毛泽东就教育",
+        "hits": 1,
+        "page": 321
+      },
+      "reader_url": "http://127.0.0.1:8765/?doc=a31574aa61e70e96075ed53d&page=321"
+    },
+    {
+      "file": "毛泽东年谱\\毛泽东年谱 1949-1976 第06卷.pdf",
+      "series": "毛泽东年谱",
+      "id": "70094ab912b256b2cc191ecc",
+      "pages": 664,
+      "methods": {
+        "ocr": 1,
+        "text": 663
+      },
+      "bytes": 2309979,
+      "sha256": "5f306e74f336fe1e5d36e0fef03540470660d126d57f04771fb9b04afe152631",
+      "verified_search": {
+        "keyword": "向到会的人宣",
+        "hits": 1,
+        "page": 333
+      },
+      "reader_url": "http://127.0.0.1:8765/?doc=70094ab912b256b2cc191ecc&page=333"
+    },
+    {
+      "file": "毛泽东选集\\毛泽东选集 第01卷.pdf",
+      "series": "毛泽东选集",
+      "id": "dfb995e2f7a2f342e122a7ba",
+      "pages": 322,
+      "methods": {
+        "ocr": 2,
+        "text": 320
+      },
+      "bytes": 1793579,
+      "sha256": "04e3f512506d78aa1daf6ba69165c564dc497a45a79549dafbc92b06aecc069e",
+      "verified_search": {
+        "keyword": "央全会上的报",
+        "hits": 1,
+        "page": 162
+      },
+      "reader_url": "http://127.0.0.1:8765/?doc=dfb995e2f7a2f342e122a7ba&page=162"
+    },
+    {
+      "file": "毛泽东选集\\毛泽东选集 第02卷.pdf",
+      "series": "毛泽东选集",
+      "id": "480e1947c5d26f07e084149d",
+      "pages": 442,
+      "methods": {
+        "ocr": 1,
+        "text": 441
+      },
+      "bytes": 2032401,
+      "sha256": "f793b066a2e6f2deba1748e0bd025abe61b111a0e41b4e55b6b07382e70c90b0",
+      "verified_search": {
+        "keyword": "青年运动的方",
+        "hits": 7,
+        "page": 7
+      },
+      "reader_url": "http://127.0.0.1:8765/?doc=480e1947c5d26f07e084149d&page=7"
+    },
+    {
+      "file": "毛泽东选集\\毛泽东选集 第03卷.pdf",
+      "series": "毛泽东选集",
+      "id": "2626672d92d523bae7e5c20d",
+      "pages": 330,
+      "methods": {
+        "ocr": 1,
+        "text": 329
+      },
+      "bytes": 1617312,
+      "sha256": "9d98781223e5db727bfe1dad7d6a7a45f90b620f194a6408fff164c3787077cd",
+      "verified_search": {
+        "keyword": "关于若干历史",
+        "hits": 31,
+        "page": 5
+      },
+      "reader_url": "http://127.0.0.1:8765/?doc=2626672d92d523bae7e5c20d&page=5"
+    },
+    {
+      "file": "毛泽东选集\\毛泽东选集 第04卷.pdf",
+      "series": "毛泽东选集",
+      "id": "7f6a523e42ee9f9b25dfaae5",
+      "pages": 396,
+      "methods": {
+        "ocr": 1,
+        "text": 395
+      },
+      "bytes": 2603336,
+      "sha256": "6d02e641aaa0f72920a3a3ef28bb48fa516c948749254d69609199e7d6cce660",
+      "verified_search": {
+        "keyword": "一切人的宽大",
+        "hits": 1,
+        "page": 199
+      },
+      "reader_url": "http://127.0.0.1:8765/?doc=7f6a523e42ee9f9b25dfaae5&page=199"
+    },
+    {
+      "file": "毛泽东选集\\毛泽东选集 第05卷.pdf",
+      "series": "毛泽东选集",
+      "id": "4e99b08e873e5b14cb8c939e",
+      "pages": 514,
+      "methods": {
+        "ocr": 2,
+        "text": 512
+      },
+      "bytes": 3935506,
+      "sha256": "16cf371d663c0bef409dae145bd069aecef21760f6051ca39a16dba4188c5c0d",
+      "verified_search": {
+        "keyword": "批评资本主义",
+        "hits": 1,
+        "page": 258
+      },
+      "reader_url": "http://127.0.0.1:8765/?doc=4e99b08e873e5b14cb8c939e&page=258"
+    }
+  ]
+}

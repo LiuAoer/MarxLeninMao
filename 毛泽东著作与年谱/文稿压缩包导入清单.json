@@ -1,0 +1,431 @@
+[
+  {
+    "series": "建国以来毛泽东文稿",
+    "file": "建国以来毛泽东文稿\\建国以来毛泽东文稿 第08册.pdf",
+    "source_archive": "http://www.mzdbl.cn/maoxuan/%E5%BB%BA%E5%9B%BD%E4%BB%A5%E6%9D%A5%E6%AF%9B%E6%B3%BD%E4%B8%9C%E6%96%87%E7%A8%BF1-13.rar",
+    "archive_member": "建国以来毛泽东文稿 [第八册].pdf",
+    "member_crc32": "baa2602a",
+    "downloaded_at": "2026-10-24T21:50:05+08:00",
+    "bytes": 11397137,
+    "pages": 671,
+    "sha256": "bc1f91e36bc20f365c1b84d666e60c2d38764e92478168a71f69f3cb3ced349e",
+    "sample_pages": [
+      {
+        "page": 1,
+        "text_chars": 34,
+        "images": 1
+      },
+      {
+        "page": 21,
+        "text_chars": 620,
+        "images": 0
+      },
+      {
+        "page": 336,
+        "text_chars": 2079,
+        "images": 0
+      },
+      {
+        "page": 671,
+        "text_chars": 865,
+        "images": 0
+      }
+    ]
+  },
+  {
+    "series": "建国以来毛泽东文稿",
+    "file": "建国以来毛泽东文稿\\建国以来毛泽东文稿 第02册.pdf",
+    "source_archive": "http://www.mzdbl.cn/maoxuan/%E5%BB%BA%E5%9B%BD%E4%BB%A5%E6%9D%A5%E6%AF%9B%E6%B3%BD%E4%B8%9C%E6%96%87%E7%A8%BF1-13.rar",
+    "archive_member": "建国以来毛泽东文稿 [第二册].pdf",
+    "member_crc32": "444fbb25",
+    "downloaded_at": "2026-10-24T21:50:05+08:00",
+    "bytes": 13039232,
+    "pages": 713,
+    "sha256": "c67f31a47842a393fae1a9427c883fcb869f4ff525f959479e1e238f010efc18",
+    "sample_pages": [
+      {
+        "page": 1,
+        "text_chars": 34,
+        "images": 1
+      },
+      {
+        "page": 21,
+        "text_chars": 650,
+        "images": 0
+      },
+      {
+        "page": 357,
+        "text_chars": 191,
+        "images": 0
+      },
+      {
+        "page": 713,
+        "text_chars": 1657,
+        "images": 0
+      }
+    ]
+  },
+  {
+    "series": "建国以来毛泽东文稿",
+    "file": "建国以来毛泽东文稿\\建国以来毛泽东文稿 第09册.pdf",
+    "source_archive": "http://www.mzdbl.cn/maoxuan/%E5%BB%BA%E5%9B%BD%E4%BB%A5%E6%9D%A5%E6%AF%9B%E6%B3%BD%E4%B8%9C%E6%96%87%E7%A8%BF1-13.rar",
+    "archive_member": "建国以来毛泽东文稿 [第九册].pdf",
+    "member_crc32": "b111e580",
+    "downloaded_at": "2026-10-24T21:50:52+08:00",
+    "bytes": 12946023,
+    "pages": 651,
+    "sha256": "e42980872eca21b2abecb21d52a31c6032b62dbe08392ad67aed4e03933c1f5e",
+    "sample_pages": [
+      {
+        "page": 1,
+        "text_chars": 34,
+        "images": 1
+      },
+      {
+        "page": 21,
+        "text_chars": 1532,
+        "images": 0
+      },
+      {
+        "page": 326,
+        "text_chars": 256,
+        "images": 0
+      },
+      {
+        "page": 651,
+        "text_chars": 132,
+        "images": 0
+      }
+    ]
+  },
+  {
+    "series": "建国以来毛泽东文稿",
+    "file": "建国以来毛泽东文稿\\建国以来毛泽东文稿 第06册.pdf",
+    "source_archive": "http://www.mzdbl.cn/maoxuan/%E5%BB%BA%E5%9B%BD%E4%BB%A5%E6%9D%A5%E6%AF%9B%E6%B3%BD%E4%B8%9C%E6%96%87%E7%A8%BF1-13.rar",
+    "archive_member": "建国以来毛泽东文稿 [第六册].pdf",
+    "member_crc32": "3cbcd442",
+    "downloaded_at": "2026-10-24T21:50:52+08:00",
+    "bytes": 13590041,
+    "pages": 702,
+    "sha256": "694f316f70707c1b005390285a70f3847ab84a7e583626b46b965d20eb7556fc",
+    "sample_pages": [
+      {
+        "page": 1,
+        "text_chars": 34,
+        "images": 1
+      },
+      {
+        "page": 21,
+        "text_chars": 638,
+        "images": 0
+      },
+      {
+        "page": 352,
+        "text_chars": 1505,
+        "images": 0
+      },
+      {
+        "page": 702,
+        "text_chars": 550,
+        "images": 0
+      }
+    ]
+  },
+  {
+    "series": "建国以来毛泽东文稿",
+    "file": "建国以来毛泽东文稿\\建国以来毛泽东文稿 第07册.pdf",
+    "source_archive": "http://www.mzdbl.cn/maoxuan/%E5%BB%BA%E5%9B%BD%E4%BB%A5%E6%9D%A5%E6%AF%9B%E6%B3%BD%E4%B8%9C%E6%96%87%E7%A8%BF1-13.rar",
+    "archive_member": "建国以来毛泽东文稿 [第七册].pdf",
+    "member_crc32": "bf3515e4",
+    "downloaded_at": "2026-10-24T21:51:38+08:00",
+    "bytes": 12699456,
+    "pages": 702,
+    "sha256": "229026f9b6d8f3bc4e5492130b3eef593c427c40106a984d53de23a62e65dcec",
+    "sample_pages": [
+      {
+        "page": 1,
+        "text_chars": 34,
+        "images": 1
+      },
+      {
+        "page": 21,
+        "text_chars": 562,
+        "images": 0
+      },
+      {
+        "page": 352,
+        "text_chars": 1088,
+        "images": 0
+      },
+      {
+        "page": 702,
+        "text_chars": 645,
+        "images": 0
+      }
+    ]
+  },
+  {
+    "series": "建国以来毛泽东文稿",
+    "file": "建国以来毛泽东文稿\\建国以来毛泽东文稿 第03册.pdf",
+    "source_archive": "http://www.mzdbl.cn/maoxuan/%E5%BB%BA%E5%9B%BD%E4%BB%A5%E6%9D%A5%E6%AF%9B%E6%B3%BD%E4%B8%9C%E6%96%87%E7%A8%BF1-13.rar",
+    "archive_member": "建国以来毛泽东文稿 [第三册].pdf",
+    "member_crc32": "6d801883",
+    "downloaded_at": "2026-10-24T21:52:53+08:00",
+    "bytes": 13715962,
+    "pages": 734,
+    "sha256": "f63d2a5240812a453d6d2b41326e64a2b884f9d6a793f7e1bef22f186dfcce47",
+    "sample_pages": [
+      {
+        "page": 1,
+        "text_chars": 34,
+        "images": 1
+      },
+      {
+        "page": 21,
+        "text_chars": 1451,
+        "images": 0
+      },
+      {
+        "page": 368,
+        "text_chars": 141,
+        "images": 0
+      },
+      {
+        "page": 734,
+        "text_chars": 1552,
+        "images": 0
+      }
+    ]
+  },
+  {
+    "series": "建国以来毛泽东文稿",
+    "file": "建国以来毛泽东文稿\\建国以来毛泽东文稿 第10册.pdf",
+    "source_archive": "http://www.mzdbl.cn/maoxuan/%E5%BB%BA%E5%9B%BD%E4%BB%A5%E6%9D%A5%E6%AF%9B%E6%B3%BD%E4%B8%9C%E6%96%87%E7%A8%BF1-13.rar",
+    "archive_member": "建国以来毛泽东文稿 [第十册].pdf",
+    "member_crc32": "f458d1c9",
+    "downloaded_at": "2026-10-24T21:53:09+08:00",
+    "bytes": 8207390,
+    "pages": 494,
+    "sha256": "5ae95b8e52f962c2b8c3b4b8b34ddccb837a03f61ec3abe13a24b8e11c47a1b1",
+    "sample_pages": [
+      {
+        "page": 1,
+        "text_chars": 34,
+        "images": 1
+      },
+      {
+        "page": 21,
+        "text_chars": 1240,
+        "images": 0
+      },
+      {
+        "page": 248,
+        "text_chars": 412,
+        "images": 0
+      },
+      {
+        "page": 494,
+        "text_chars": 968,
+        "images": 0
+      }
+    ]
+  },
+  {
+    "series": "建国以来毛泽东文稿",
+    "file": "建国以来毛泽东文稿\\建国以来毛泽东文稿 第11册.pdf",
+    "source_archive": "http://www.mzdbl.cn/maoxuan/%E5%BB%BA%E5%9B%BD%E4%BB%A5%E6%9D%A5%E6%AF%9B%E6%B3%BD%E4%B8%9C%E6%96%87%E7%A8%BF1-13.rar",
+    "archive_member": "建国以来毛泽东文稿 [第十一册].pdf",
+    "member_crc32": "4bea3249",
+    "downloaded_at": "2026-10-24T21:53:39+08:00",
+    "bytes": 10012526,
+    "pages": 525,
+    "sha256": "b5c194398b686285c02a1a1f05154c5001fb1624e27a56e49ae8c1608f901192",
+    "sample_pages": [
+      {
+        "page": 1,
+        "text_chars": 37,
+        "images": 1
+      },
+      {
+        "page": 21,
+        "text_chars": 1467,
+        "images": 0
+      },
+      {
+        "page": 263,
+        "text_chars": 1811,
+        "images": 0
+      },
+      {
+        "page": 525,
+        "text_chars": 771,
+        "images": 0
+      }
+    ]
+  },
+  {
+    "series": "建国以来毛泽东文稿",
+    "file": "建国以来毛泽东文稿\\建国以来毛泽东文稿 第04册.pdf",
+    "source_archive": "http://www.mzdbl.cn/maoxuan/%E5%BB%BA%E5%9B%BD%E4%BB%A5%E6%9D%A5%E6%AF%9B%E6%B3%BD%E4%B8%9C%E6%96%87%E7%A8%BF1-13.rar",
+    "archive_member": "建国以来毛泽东文稿 [第四册].pdf",
+    "member_crc32": "9a80d789",
+    "downloaded_at": "2026-10-24T21:54:55+08:00",
+    "bytes": 12110705,
+    "pages": 678,
+    "sha256": "19a0d7863044e823ad6eff92bd52f5ff24542ec693dbdc9876990834cbff7a8d",
+    "sample_pages": [
+      {
+        "page": 1,
+        "text_chars": 34,
+        "images": 1
+      },
+      {
+        "page": 21,
+        "text_chars": 687,
+        "images": 0
+      },
+      {
+        "page": 340,
+        "text_chars": 1314,
+        "images": 0
+      },
+      {
+        "page": 678,
+        "text_chars": 347,
+        "images": 0
+      }
+    ]
+  },
+  {
+    "series": "建国以来毛泽东文稿",
+    "file": "建国以来毛泽东文稿\\建国以来毛泽东文稿 第05册.pdf",
+    "source_archive": "http://www.mzdbl.cn/maoxuan/%E5%BB%BA%E5%9B%BD%E4%BB%A5%E6%9D%A5%E6%AF%9B%E6%B3%BD%E4%B8%9C%E6%96%87%E7%A8%BF1-13.rar",
+    "archive_member": "建国以来毛泽东文稿 [第五册].pdf",
+    "member_crc32": "b44249cd",
+    "downloaded_at": "2026-10-24T21:55:55+08:00",
+    "bytes": 10235134,
+    "pages": 605,
+    "sha256": "05f6652538596b5faaf0679590540047997d04aa5847deb392140b4c9c96a7cb",
+    "sample_pages": [
+      {
+        "page": 1,
+        "text_chars": 34,
+        "images": 1
+      },
+      {
+        "page": 21,
+        "text_chars": 1503,
+        "images": 0
+      },
+      {
+        "page": 303,
+        "text_chars": 255,
+        "images": 0
+      },
+      {
+        "page": 605,
+        "text_chars": 434,
+        "images": 0
+      }
+    ]
+  },
+  {
+    "series": "建国以来毛泽东文稿",
+    "file": "建国以来毛泽东文稿\\建国以来毛泽东文稿 第01册.pdf",
+    "source_archive": "http://www.mzdbl.cn/maoxuan/%E5%BB%BA%E5%9B%BD%E4%BB%A5%E6%9D%A5%E6%AF%9B%E6%B3%BD%E4%B8%9C%E6%96%87%E7%A8%BF1-13.rar",
+    "archive_member": "建国以来毛泽东文稿 [第一册].pdf",
+    "member_crc32": "5c320664",
+    "downloaded_at": "2026-10-24T21:56:26+08:00",
+    "bytes": 11720938,
+    "pages": 827,
+    "sha256": "3b57bec20dabe65cf0faf8b94e80ce521a59582ab39aa764c9b5c8e0de2380ef",
+    "sample_pages": [
+      {
+        "page": 1,
+        "text_chars": 34,
+        "images": 1
+      },
+      {
+        "page": 21,
+        "text_chars": 642,
+        "images": 0
+      },
+      {
+        "page": 414,
+        "text_chars": 406,
+        "images": 0
+      },
+      {
+        "page": 827,
+        "text_chars": 1704,
+        "images": 0
+      }
+    ]
+  },
+  {
+    "series": "建国以来毛泽东文稿",
+    "file": "建国以来毛泽东文稿\\建国以来毛泽东文稿 第12册.pdf",
+    "source_archive": "http://www.mzdbl.cn/maoxuan/%E5%BB%BA%E5%9B%BD%E4%BB%A5%E6%9D%A5%E6%AF%9B%E6%B3%BD%E4%B8%9C%E6%96%87%E7%A8%BF1-13.rar",
+    "archive_member": "建国以来毛泽东文稿[第十二册].pdf",
+    "member_crc32": "3bdbbb68",
+    "downloaded_at": "2026-10-24T21:59:45+08:00",
+    "bytes": 9972227,
+    "pages": 650,
+    "sha256": "e240b91ae43f94c62098ea37afac2e62a8c7059c568d2c4ea15d29caaa6394f0",
+    "sample_pages": [
+      {
+        "page": 1,
+        "text_chars": 0,
+        "images": 1
+      },
+      {
+        "page": 21,
+        "text_chars": 0,
+        "images": 1
+      },
+      {
+        "page": 326,
+        "text_chars": 0,
+        "images": 1
+      },
+      {
+        "page": 650,
+        "text_chars": 0,
+        "images": 1
+      }
+    ]
+  },
+  {
+    "series": "建国以来毛泽东文稿",
+    "file": "建国以来毛泽东文稿\\建国以来毛泽东文稿 第13册.pdf",
+    "source_archive": "http://www.mzdbl.cn/maoxuan/%E5%BB%BA%E5%9B%BD%E4%BB%A5%E6%9D%A5%E6%AF%9B%E6%B3%BD%E4%B8%9C%E6%96%87%E7%A8%BF1-13.rar",
+    "archive_member": "建国以来毛泽东文稿[第十三册].pdf",
+    "member_crc32": "8c827d22",
+    "downloaded_at": "2026-10-24T22:03:16+08:00",
+    "bytes": 10126028,
+    "pages": 569,
+    "sha256": "81e8d656fde40d806e8d75d9159e25a49560228e862db656fe9e9e7854a8df43",
+    "sample_pages": [
+      {
+        "page": 1,
+        "text_chars": 0,
+        "images": 1
+      },
+      {
+        "page": 21,
+        "text_chars": 0,
+        "images": 1
+      },
+      {
+        "page": 285,
+        "text_chars": 0,
+        "images": 1
+      },
+      {
+        "page": 569,
+        "text_chars": 0,
+        "images": 1
+      }
+    ]
+  }
+]
